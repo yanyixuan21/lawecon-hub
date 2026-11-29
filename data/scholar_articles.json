@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29 07:30",
+ "updated_at": "2026-11-29 20:33",
  "count": 143,
  "articles": [
   {
@@ -221,7 +221,7 @@
    "journal": "Toulouse 1 Capitole Publications (Université Toulouse I Capitole)",
    "journal_id": "",
    "date": "2026-09-10",
-   "abstract": "En quelques années, le monde a connu une mutation profonde, qu’incarne aujourd’hui la politique de Donald Trump. La brutalisation diplomatique, l’insécurité géopolitique et les attaques contre le libre-échange ont rebattu les cartes d’un ordre anciennement fondé sur la coopération entre les pays. L’économie est désormais mobilisée comme un instrument de puissance, dans un contexte où domine la loi du plus fort.Face à ces bouleversements, la France et l’Europe, qui accusent des retards stratégiques importants, courent le risque d’un déclassement technologique, économique et d’une dépendance accrue. Comment l’éviter ? Comment empêcher qu’elles deviennent de simples variables d’ajustement dans la rivalité entre les États-Unis et la Chine ?Dans cet essai, le prix Nobel d’économie Jean Tirole et Karine Van der Straeten livrent leur analyse de la situation et les solutions pour en sortir. Selon eux, la France et l’Europe ne sont pas condamnées au déclin, mais elles sont condamnées à faire des choix forts. C’est à ce prix qu’elles pourront préserver leur modèle économique, social et démocratique.",
+   "abstract": "En quelques années, le monde a connu une mutation profonde, qu’incarne aujourd’hui la politique de Donald Trump. La brutalisation diplomatique, l’insécurité géopolitique et les attaques contre le libre-échange ont rebattu les cartes d’un ordre anciennement fondé sur la coopération entre les pays. L’économie est désormais mobilisée comme un instrument de puissance, dans un contexte où domine la loi du plus fort. Face à ces bouleversements, la France et l’Europe, qui accusent des retards stratégiques importants, courent le risque d’un déclassement technologique, économique et d’une dépendance accrue. Comment l’éviter ? Comment empêcher qu’elles deviennent de simples variables d’ajustement dans la rivalité entre les États-Unis et la Chine ?Dans cet essai, le prix Nobel d’économie Jean Tirole et Karine Van der Straeten livrent leur analyse de la situation et les solutions pour en sortir. Selon eux, la France et l’Europe ne sont pas condamnées au déclin, mais elles sont condamnées à faire des choix forts. C’est à ce prix qu’elles pourront préserver leur modèle économique, social et démocratique.",
    "type": "book",
    "url": "https://openalex.org/works/W7214414438",
    "scholar_id": "jean-tirole",
@@ -708,7 +708,7 @@
     "Alexandre de Cornière",
     "Andrea Mantovani"
    ],
-   "journal": "Toulouse 1 Capitole Publications (Université Toulouse I Capitole)",
+   "journal": "Toulouse Capitole Publications (University Toulouse 1 Capitole)",
    "journal_id": "",
    "date": "2026-06-01",
    "abstract": "As cloud computing continues to expand, it has drawn significant attention from policymakers due to concerns over market concentration and potentially controversial practices employed by dominant providers. In this paper, we examine the impact of egress fees, which are imposed on users when switching providers. Using a two-period horizontal differentiated duopoly model, we analyze their effects on firms and society. Our findings reveal that cloud providers have strong incentives to implement egress fees, yet these fees harm users. Regulating egress fees has often been evoked as a solution, ranging from banning them to capping them at the cost of transfer. We find that regulation improves user surplus, but excessive regulation, such as banning such fees, may harm total welfare when providers’ data-transfer costs or users’ operational switching costs are high. We also find that regulation can have opposing effects on societal outcomes: while it may incentivize cloud providers to increase switching costs for users, thereby harming society, it may also stimulate cloud usage, a consideration that may matter in policy environments where increasing cloud adoption is itself an objective.",
@@ -1429,7 +1429,7 @@
    "journal": "National Bureau of Economic Research",
    "journal_id": "",
    "date": "2026-01-01",
-   "abstract": "To investigate the emergence of a pro-wealthy bias in the US Supreme Court, we develop a protocol to identify and analyze all cases involving economic issues from 1953 to the present.We categorize the parties in these cases as \"rich\" or \"poor\" according to their likelihood of being wealthy.A vote is pro-rich if that outcome would directly shift resources to the party that is more likely to be wealthy.Using this dataset, we estimate case-specific intercepts, justice-specific latent ideal points, and party-level time trends using the Bayesian methods pioneered by Martin and Quinn (2002).In the 1950s, justices appointed by the two parties appear similar in their propensity to cast pro-rich votes.Over the sample period, we estimate a steady increase in polarization, culminating in an implied party gap of 47 percentage points by 2022.The magnitude of the gap suggests the usefulness of an economic metric for prediction relative to ideologies such as originalism or textualism.",
+   "abstract": "To investigate the emergence of a pro-wealthy bias in the US Supreme Court, we develop a protocol to identify and analyze all cases involving economic issues from 1953 to the present. We categorize the parties in these cases as \"rich\" or \"poor\" according to their likelihood of being wealthy.A vote is pro-rich if that outcome would directly shift resources to the party that is more likely to be wealthy. Using this dataset, we estimate case-specific intercepts, justice-specific latent ideal points, and party-level time trends using the Bayesian methods pioneered by Martin and Quinn (2002). In the 1950s, justices appointed by the two parties appear similar in their propensity to cast pro-rich votes. Over the sample period, we estimate a steady increase in polarization, culminating in an implied party gap of 47 percentage points by 2022. The magnitude of the gap suggests the usefulness of an economic metric for prediction relative to ideologies such as originalism or textualism.",
    "type": "report",
    "url": "https://doi.org/10.3386/w34643",
    "scholar_id": "fiona-scott-morton",
