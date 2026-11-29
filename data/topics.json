@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-28 20:05",
- "doc_count": 371,
+ "updated_at": "2026-11-29 07:30",
+ "doc_count": 369,
  "heat": [
   {
    "term": "costs",
@@ -35,10 +35,6 @@
    "count": 14
   },
   {
-   "term": "role",
-   "count": 12
-  },
-  {
    "term": "firm",
    "count": 12
   },
@@ -48,6 +44,10 @@
   },
   {
    "term": "strategic",
+   "count": 11
+  },
+  {
+   "term": "role",
    "count": 11
   },
   {
@@ -151,10 +151,6 @@
    "count": 7
   },
   {
-   "term": "settlement",
-   "count": 7
-  },
-  {
    "term": "china",
    "count": 7
   },
@@ -168,10 +164,6 @@
   },
   {
    "term": "power",
-   "count": 7
-  },
-  {
-   "term": "good",
    "count": 7
   },
   {
@@ -207,7 +199,7 @@
    "count": 6
   },
   {
-   "term": "deterrence",
+   "term": "settlement",
    "count": 6
   },
   {
@@ -236,10 +228,6 @@
   },
   {
    "term": "act",
-   "count": 6
-  },
-  {
-   "term": "supply",
    "count": 6
   },
   {
@@ -281,6 +269,18 @@
   {
    "term": "contracts",
    "count": 6
+  },
+  {
+   "term": "licensing",
+   "count": 6
+  },
+  {
+   "term": "size",
+   "count": 6
+  },
+  {
+   "term": "third-party",
+   "count": 5
   }
  ],
  "profiles": {
@@ -457,8 +457,8 @@
    ]
   },
   "aler": {
-   "count": 27,
-   "avg_authors": 2.1,
+   "count": 25,
+   "avg_authors": 2.2,
    "terms": [
     {
      "term": "labor market",
@@ -474,10 +474,6 @@
     },
     {
      "term": "experiment",
-     "count": 3
-    },
-    {
-     "term": "labor",
      "count": 3
     },
     {
