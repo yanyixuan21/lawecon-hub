@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-29 20:33",
- "doc_count": 369,
+ "updated_at": "2026-11-30 08:27",
+ "doc_count": 368,
  "heat": [
   {
    "term": "costs",
@@ -419,7 +419,7 @@
    ]
   },
   "ejle": {
-   "count": 31,
+   "count": 30,
    "avg_authors": 2.2,
    "terms": [
     {
@@ -436,7 +436,7 @@
     },
     {
      "term": "economics",
-     "count": 7
+     "count": 6
     },
     {
      "term": "public",
