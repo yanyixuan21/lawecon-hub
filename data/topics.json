@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30 08:27",
- "doc_count": 368,
+ "updated_at": "2026-12-01 02:07",
+ "doc_count": 369,
  "heat": [
   {
    "term": "costs",
@@ -285,7 +285,7 @@
  ],
  "profiles": {
   "irle": {
-   "count": 44,
+   "count": 45,
    "avg_authors": 2.3,
    "terms": [
     {
