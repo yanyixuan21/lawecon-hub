@@ -1,34 +1,34 @@
 {
- "updated_at": "2026-12-01 02:07",
- "doc_count": 369,
+ "updated_at": "2026-12-02 02:35",
+ "doc_count": 332,
  "heat": [
   {
-   "term": "costs",
-   "count": 21
-  },
-  {
    "term": "innovation",
-   "count": 20
+   "count": 21
   },
   {
    "term": "firms",
    "count": 18
   },
   {
-   "term": "platform",
+   "term": "costs",
    "count": 17
-  },
-  {
-   "term": "entry",
-   "count": 17
-  },
-  {
-   "term": "consumer",
-   "count": 16
   },
   {
    "term": "litigation",
    "count": 15
+  },
+  {
+   "term": "platform",
+   "count": 15
+  },
+  {
+   "term": "entry",
+   "count": 15
+  },
+  {
+   "term": "consumer",
+   "count": 14
   },
   {
    "term": "tax",
@@ -47,16 +47,12 @@
    "count": 11
   },
   {
-   "term": "role",
-   "count": 11
-  },
-  {
    "term": "collusion",
-   "count": 11
+   "count": 10
   },
   {
-   "term": "industry",
-   "count": 11
+   "term": "role",
+   "count": 10
   },
   {
    "term": "rules",
@@ -67,19 +63,7 @@
    "count": 10
   },
   {
-   "term": "judicial",
-   "count": 10
-  },
-  {
-   "term": "incentives",
-   "count": 10
-  },
-  {
    "term": "prices",
-   "count": 10
-  },
-  {
-   "term": "cartel",
    "count": 10
   },
   {
@@ -87,7 +71,11 @@
    "count": 10
   },
   {
-   "term": "value",
+   "term": "industry",
+   "count": 9
+  },
+  {
+   "term": "quality",
    "count": 9
   },
   {
@@ -95,31 +83,23 @@
    "count": 9
   },
   {
+   "term": "judicial",
+   "count": 9
+  },
+  {
+   "term": "incentives",
+   "count": 9
+  },
+  {
    "term": "consumers",
    "count": 9
-  },
-  {
-   "term": "efficiency",
-   "count": 9
-  },
-  {
-   "term": "industrial",
-   "count": 9
-  },
-  {
-   "term": "public procurement",
-   "count": 8
-  },
-  {
-   "term": "welfare",
-   "count": 8
   },
   {
    "term": "design",
    "count": 8
   },
   {
-   "term": "product",
+   "term": "value",
    "count": 8
   },
   {
@@ -143,7 +123,7 @@
    "count": 8
   },
   {
-   "term": "italian",
+   "term": "industrial",
    "count": 8
   },
   {
@@ -151,15 +131,19 @@
    "count": 7
   },
   {
-   "term": "china",
+   "term": "public procurement",
+   "count": 7
+  },
+  {
+   "term": "welfare",
+   "count": 7
+  },
+  {
+   "term": "product",
    "count": 7
   },
   {
    "term": "dynamic",
-   "count": 7
-  },
-  {
-   "term": "search",
    "count": 7
   },
   {
@@ -175,19 +159,11 @@
    "count": 7
   },
   {
-   "term": "test",
-   "count": 7
-  },
-  {
-   "term": "interoperability",
+   "term": "efficiency",
    "count": 7
   },
   {
    "term": "rule",
-   "count": 7
-  },
-  {
-   "term": "financial",
    "count": 7
   },
   {
@@ -203,11 +179,39 @@
    "count": 6
   },
   {
-   "term": "endogenous",
+   "term": "choice",
+   "count": 6
+  },
+  {
+   "term": "china",
+   "count": 6
+  },
+  {
+   "term": "search",
+   "count": 6
+  },
+  {
+   "term": "auctions",
+   "count": 6
+  },
+  {
+   "term": "cartel",
    "count": 6
   },
   {
    "term": "damages",
+   "count": 6
+  },
+  {
+   "term": "framework",
+   "count": 6
+  },
+  {
+   "term": "among",
+   "count": 6
+  },
+  {
+   "term": "harm",
    "count": 6
   },
   {
@@ -219,19 +223,11 @@
    "count": 6
   },
   {
-   "term": "trade",
-   "count": 6
-  },
-  {
    "term": "insights",
    "count": 6
   },
   {
    "term": "act",
-   "count": 6
-  },
-  {
-   "term": "significant",
    "count": 6
   },
   {
@@ -243,7 +239,7 @@
    "count": 6
   },
   {
-   "term": "structural",
+   "term": "test",
    "count": 6
   },
   {
@@ -251,7 +247,7 @@
    "count": 6
   },
   {
-   "term": "marginal",
+   "term": "interoperability",
    "count": 6
   },
   {
@@ -259,11 +255,11 @@
    "count": 6
   },
   {
-   "term": "investment",
+   "term": "contract",
    "count": 6
   },
   {
-   "term": "contract",
+   "term": "italian",
    "count": 6
   },
   {
@@ -281,11 +277,15 @@
   {
    "term": "third-party",
    "count": 5
+  },
+  {
+   "term": "institutions",
+   "count": 5
   }
  ],
  "profiles": {
   "irle": {
-   "count": 45,
+   "count": 36,
    "avg_authors": 2.3,
    "terms": [
     {
@@ -293,31 +293,19 @@
      "count": 2
     },
     {
-     "term": "judicial independence",
-     "count": 2
-    },
-    {
-     "term": "transaction costs",
-     "count": 2
-    },
-    {
-     "term": "liability",
-     "count": 5
-    },
-    {
      "term": "enforcement",
      "count": 5
     },
     {
-     "term": "judicial",
-     "count": 4
-    },
-    {
-     "term": "costs",
+     "term": "social",
      "count": 3
     },
     {
-     "term": "social",
+     "term": "costly",
+     "count": 3
+    },
+    {
+     "term": "judicial",
      "count": 3
     },
     {
@@ -327,17 +315,9 @@
    ]
   },
   "ijio": {
-   "count": 115,
+   "count": 94,
    "avg_authors": 2.5,
    "terms": [
-    {
-     "term": "market definition",
-     "count": 3
-    },
-    {
-     "term": "personalized pricing",
-     "count": 2
-    },
     {
      "term": "state-owned enterprises",
      "count": 2
@@ -359,39 +339,49 @@
      "count": 2
     },
     {
-     "term": "consumer search",
+     "term": "manufacturing firms",
+     "count": 2
+    },
+    {
+     "term": "market definition",
+     "count": 2
+    },
+    {
+     "term": "competition market",
      "count": 2
     },
     {
      "term": "market",
-     "count": 18
+     "count": 16
     },
     {
      "term": "price",
-     "count": 10
+     "count": 9
+    }
+   ]
+  },
+  "ejle": {
+   "count": 27,
+   "avg_authors": 2.2,
+   "terms": [
+    {
+     "term": "european economics",
+     "count": 3
+    },
+    {
+     "term": "economics",
+     "count": 6
+    },
+    {
+     "term": "european",
+     "count": 3
     }
    ]
   },
   "rio": {
-   "count": 40,
-   "avg_authors": 2.4,
+   "count": 37,
+   "avg_authors": 2.2,
    "terms": [
-    {
-     "term": "year economics",
-     "count": 2
-    },
-    {
-     "term": "economics antitrust",
-     "count": 2
-    },
-    {
-     "term": "antitrust division",
-     "count": 2
-    },
-    {
-     "term": "recent developments",
-     "count": 2
-    },
     {
      "term": "horizontal mergers",
      "count": 2
@@ -409,49 +399,27 @@
      "count": 2
     },
     {
-     "term": "competition",
-     "count": 6
+     "term": "pricing after",
+     "count": 2
+    },
+    {
+     "term": "adam smith",
+     "count": 2
     },
     {
      "term": "pricing",
      "count": 5
-    }
-   ]
-  },
-  "ejle": {
-   "count": 30,
-   "avg_authors": 2.2,
-   "terms": [
-    {
-     "term": "european economics",
-     "count": 3
     },
     {
-     "term": "public procurement",
-     "count": 2
+     "term": "competition",
+     "count": 5
     },
     {
-     "term": "cartel fines",
-     "count": 2
+     "term": "mergers",
+     "count": 4
     },
     {
-     "term": "economics",
-     "count": 6
-    },
-    {
-     "term": "public",
-     "count": 3
-    },
-    {
-     "term": "italian",
-     "count": 3
-    },
-    {
-     "term": "european",
-     "count": 3
-    },
-    {
-     "term": "cartel",
+     "term": "after",
      "count": 3
     }
    ]
@@ -533,7 +501,7 @@
    ]
   },
   "jie": {
-   "count": 29,
+   "count": 28,
    "avg_authors": 2.0,
    "terms": [
     {
@@ -542,7 +510,7 @@
     },
     {
      "term": "information",
-     "count": 4
+     "count": 3
     }
    ]
   },

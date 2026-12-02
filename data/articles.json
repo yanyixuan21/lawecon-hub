@@ -1,7 +1,52 @@
 {
- "updated_at": "2026-12-01 02:07",
- "count": 369,
+ "updated_at": "2026-12-02 02:34",
+ "count": 332,
  "articles": [
+  {
+   "doi": "10.1016/j.irle.2026.106364",
+   "title": "The political economy of beliefs: Why fiscal and social conservatives come hand-in-hand",
+   "authors": [
+    "Chen D L",
+    "Lind J T"
+   ],
+   "journal": "International Review of Law and Economics",
+   "journal_id": "irle",
+   "date": "2026-12-02",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.irle.2026.106364"
+  },
+  {
+   "doi": "10.1016/j.ijindorg.2026.103346",
+   "title": "Collusion detection with graph neural networks",
+   "authors": [
+    "Gomes L",
+    "Kueck J",
+    "Mattes M",
+    "Spindler M",
+    "Zaytsev A"
+   ],
+   "journal": "International Journal of Industrial Organization",
+   "journal_id": "ijio",
+   "date": "2026-12-02",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.ijindorg.2026.103346"
+  },
+  {
+   "doi": "10.1016/j.ijindorg.2026.103348",
+   "title": "Best-Price provision under loss aversion",
+   "authors": [
+    "Altınok A",
+    "Yılmaz M"
+   ],
+   "journal": "International Journal of Industrial Organization",
+   "journal_id": "ijio",
+   "date": "2026-12-02",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.ijindorg.2026.103348"
+  },
   {
    "doi": "10.1016/j.irle.2026.106349",
    "title": "A new case for a higher standard of care: The uncompensated tertiary and third-party costs",
@@ -97,20 +142,6 @@
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106363"
-  },
-  {
-   "doi": "10.1016/j.irle.2026.106364",
-   "title": "The political economy of beliefs: Why fiscal and social conservatives come hand-in-hand",
-   "authors": [
-    "Chen D L",
-    "Lind J T"
-   ],
-   "journal": "International Review of Law and Economics",
-   "journal_id": "irle",
-   "date": "2026-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.irle.2026.106364"
   },
   {
    "doi": "10.1016/j.ijindorg.2026.103320",
@@ -379,37 +410,6 @@
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103345"
   },
   {
-   "doi": "10.1016/j.ijindorg.2026.103346",
-   "title": "Collusion detection with graph neural networks",
-   "authors": [
-    "Gomes L",
-    "Kueck J",
-    "Mattes M",
-    "Spindler M",
-    "Zaytsev A"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2026.103346"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2026.103348",
-   "title": "Best-Price provision under loss aversion",
-   "authors": [
-    "Altınok A",
-    "Yılmaz M"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2026.103348"
-  },
-  {
    "doi": "10.1016/j.irle.2026.106369",
    "title": "Editorial Board",
    "authors": [],
@@ -419,6 +419,58 @@
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106369"
+  },
+  {
+   "doi": "10.1016/j.irle.2026.106365",
+   "title": "Costly resistance, insulation, and procedure choice",
+   "authors": [
+    "Radulović B"
+   ],
+   "journal": "International Review of Law and Economics",
+   "journal_id": "irle",
+   "date": "2026-12-01",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.irle.2026.106365"
+  },
+  {
+   "doi": "10.1016/s0167-7187(26)00105-0",
+   "title": "Editorial Board",
+   "authors": [],
+   "journal": "International Journal of Industrial Organization",
+   "journal_id": "ijio",
+   "date": "2026-12-01",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/s0167-7187(26)00105-0"
+  },
+  {
+   "doi": "10.1016/j.ijindorg.2026.103359",
+   "title": "Who Bears the Loss from Technological Innovation? Evidence from Used Car Auctions",
+   "authors": [
+    "Che X",
+    "Li T",
+    "Zhao J"
+   ],
+   "journal": "International Journal of Industrial Organization",
+   "journal_id": "ijio",
+   "date": "2026-12-01",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.ijindorg.2026.103359"
+  },
+  {
+   "doi": "10.1007/s10657-026-09892-0",
+   "title": "Estimation bias in cartel overcharges: the neglected role of time-varying unobserved effects",
+   "authors": [
+    "Smuda F"
+   ],
+   "journal": "European Journal of Law and Economics",
+   "journal_id": "ejle",
+   "date": "2026-12-01",
+   "abstract": "Abstract The estimation of cartel overcharges under the EU Damages Directive relies heavily on econometric methods, with the before-during-after framework being among the most widely applied techniques recommended by the European Commission’s Practical Guide on Quantifying Harm. This article identifies a systematic source of estimation bias in this framework that has received insufficient attention in both the academic literature and judicial practice: time-varying unobserved effects. These latent temporal dynamics, such as innovation rents or gradual market shifts, influence prices independently of cartel activity but cannot be directly measured. If not properly controlled for, they distort the estimated cartel overcharge and can lead to erroneous damage awards. The article formally derives the conditions under which such a bias arises and shows that its direction and magnitude depend on the temporal structure of the unobserved effects and the specific benchmark design. Using Monte Carlo simulations based on randomly generated price data, the analysis indicates that including time polynomials can substantially reduce this bias, whereas omitting them tends to produce systematic over- or underestimation of cartel overcharges. Conversely, their precautionary inclusion absent such dynamics does not introduce systematic bias but lowers estimation precision. The polynomial degree must nonetheless be chosen with care, as an overly flexible trend can absorb genuine cartel-period variation or impose spurious curvature and thereby distort the estimated overcharge. The article further proposes diagnostic tools for detecting unobserved temporal patterns and derives practical recommendations for courts, economic experts, and legal practitioners involved in cartel damage proceedings.",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1007/s10657-026-09892-0"
   },
   {
    "doi": "10.1007/s11151-026-10074-0",
@@ -4615,586 +4667,6 @@
    "abstract": "Abstract I examine the Facebook-Giphy merger which the UK Competition and Markets Authority (CMA) blocked in 2022. The CMA’s decision marks the first time that an antitrust agency has blocked a big tech acquisition and suggests that at least some antitrust agencies are willing to take a tougher stance on mergers in the digital sector. The decision has a number of interesting features that I discuss in the paper.",
    "type": "journal-article",
    "url": "https://doi.org/10.1007/s11151-025-10040-2"
-  },
-  {
-   "doi": "10.1016/j.irle.2025.106285",
-   "title": "Liability law, Defensive medicine and Healthcare quality",
-   "authors": [
-    "Chopard B"
-   ],
-   "journal": "International Review of Law and Economics",
-   "journal_id": "irle",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.irle.2025.106285"
-  },
-  {
-   "doi": "10.1016/j.irle.2025.106284",
-   "title": "AI devices and liability",
-   "authors": [
-    "My K B",
-    "Jacob J",
-    "Lefebvre M"
-   ],
-   "journal": "International Review of Law and Economics",
-   "journal_id": "irle",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.irle.2025.106284"
-  },
-  {
-   "doi": "10.1016/j.irle.2025.106303",
-   "title": "Inter-municipal cooperation in drinking water supply: Trade-offs between transaction costs, efficiency and service quality",
-   "authors": [
-    "Guelmamen M",
-    "Garcia S",
-    "Mayol A"
-   ],
-   "journal": "International Review of Law and Economics",
-   "journal_id": "irle",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.irle.2025.106303"
-  },
-  {
-   "doi": "10.1016/j.irle.2025.106286",
-   "title": "Where’s Coase? Transaction costs reduction or rent-seeking in determining US environmental policies",
-   "authors": [
-    "Libecap G D"
-   ],
-   "journal": "International Review of Law and Economics",
-   "journal_id": "irle",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.irle.2025.106286"
-  },
-  {
-   "doi": "10.1016/j.irle.2025.106301",
-   "title": "Populist constitutional backsliding and judicial independence: Evidence from Türkiye",
-   "authors": [
-    "Garoupa N",
-    "Spruk R"
-   ],
-   "journal": "International Review of Law and Economics",
-   "journal_id": "irle",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.irle.2025.106301"
-  },
-  {
-   "doi": "10.1016/j.irle.2025.106304",
-   "title": "Collusion in bidding markets: The case of the French public transport industry",
-   "authors": [
-    "Gagnepain P",
-    "Martimort D"
-   ],
-   "journal": "International Review of Law and Economics",
-   "journal_id": "irle",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.irle.2025.106304"
-  },
-  {
-   "doi": "10.1016/j.irle.2025.106300",
-   "title": "Ideology beyond elections: Path dependence in local public service provision",
-   "authors": [
-    "Beuve J",
-    "Le Squeren Z",
-    "Moszoro M W"
-   ],
-   "journal": "International Review of Law and Economics",
-   "journal_id": "irle",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.irle.2025.106300"
-  },
-  {
-   "doi": "10.1016/j.irle.2025.106306",
-   "title": "In Memoriam: Robert D. Cooter",
-   "authors": [
-    "Parisi F"
-   ],
-   "journal": "International Review of Law and Economics",
-   "journal_id": "irle",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.irle.2025.106306"
-  },
-  {
-   "doi": "10.1016/j.irle.2025.106302",
-   "title": "Product liability influences incentives for horizontal mergers",
-   "authors": [
-    "Cosnita-Langlais A",
-    "Friehe T",
-    "Langlais E"
-   ],
-   "journal": "International Review of Law and Economics",
-   "journal_id": "irle",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.irle.2025.106302"
-  },
-  {
-   "doi": "10.1016/s0144-8188(25)00070-5",
-   "title": "Editorial Board",
-   "authors": [],
-   "journal": "International Review of Law and Economics",
-   "journal_id": "irle",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/s0144-8188(25)00070-5"
-  },
-  {
-   "doi": "10.1007/s11151-025-10044-y",
-   "title": "Recent Developments at DG Competition: 2024/2025",
-   "authors": [
-    "Adelt L",
-    "Baltzopoulos A",
-    "Herz B",
-    "Kotzeva R",
-    "Kovo D",
-    "Louge F",
-    "Magos D",
-    "Piechucka J",
-    "Tarantino E"
-   ],
-   "journal": "Review of Industrial Organization",
-   "journal_id": "rio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1007/s11151-025-10044-y"
-  },
-  {
-   "doi": "10.1007/s11151-025-10041-1",
-   "title": "The Year in Review: Economics at the Antitrust Division 2024–2025",
-   "authors": [
-    "Gross A",
-    "Mehta A",
-    "Peters C",
-    "Sanghvi C"
-   ],
-   "journal": "Review of Industrial Organization",
-   "journal_id": "rio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1007/s11151-025-10041-1"
-  },
-  {
-   "doi": "10.1007/s11151-025-10043-z",
-   "title": "General Editor’s Note: Antitrust and Regulatory Update",
-   "authors": [
-    "J. White L"
-   ],
-   "journal": "Review of Industrial Organization",
-   "journal_id": "rio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1007/s11151-025-10043-z"
-  },
-  {
-   "doi": "10.1111/joie.12399",
-   "title": "Issue Information",
-   "authors": [],
-   "journal": "The Journal of Industrial Economics",
-   "journal_id": "jie",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1111/joie.12399"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2024.103070",
-   "title": "Denial of interoperability and future first-party entry",
-   "authors": [
-    "Motta M",
-    "Peitz M"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2024.103070"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103202",
-   "title": "Competition and cooperation in international air travel markets with complements and substitutes",
-   "authors": [
-    "Fu X",
-    "Tan G"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103202"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103204",
-   "title": "Digital business models and quality investment",
-   "authors": [
-    "Allain M",
-    "Bourreau M",
-    "Darlas P"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103204"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103209",
-   "title": "Mergers and unionization: Roll together or clash?",
-   "authors": [
-    "Ge Q",
-    "Kim D",
-    "Kim M",
-    "Yoon J"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103209"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103200",
-   "title": "Welfare implications of personalized pricing in competitive platform markets: The role of network effects",
-   "authors": [
-    "Lu Q",
-    "Matsushima N",
-    "Shekhar S"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103200"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103188",
-   "title": "Corrigendum to “Brewed in North America: Mergers, marginal costs, and efficiency” [International Journal of Industrial Organization 59 (2018) 24–65]",
-   "authors": [
-    "Grieco P",
-    "Pinkse J",
-    "Slade M"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103188"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103205",
-   "title": "Does costly persuasion signal quality?",
-   "authors": [
-    "Carroni E",
-    "Ferrari L",
-    "Pignataro G"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103205"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103134",
-   "title": "Artificial intelligence and competition policy",
-   "authors": [
-    "Hagiu A",
-    "Wright J"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103134"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2024.103114",
-   "title": "Merger of complements: Empirical evidence from the eyewear industry",
-   "authors": [
-    "Gaudin G",
-    "Nagel N"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2024.103114"
-  },
-  {
-   "doi": "10.1016/s0167-7187(25)00080-3",
-   "title": "Editorial Board",
-   "authors": [],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/s0167-7187(25)00080-3"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103187",
-   "title": "Socially responsible lobbying",
-   "authors": [
-    "Hämäläinen S",
-    "Zheng Y"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103187"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2024.103127",
-   "title": "Big tech acquisitions",
-   "authors": [
-    "Cabral L"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2024.103127"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2024.103115",
-   "title": "Evaluating the impact of price caps - Evidence from the European roam-like-at-home regulation",
-   "authors": [
-    "Canzian G",
-    "Mazzarella G",
-    "Ronchail L",
-    "Verboven F",
-    "Verzillo S"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2024.103115"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103190",
-   "title": "How do hospital markets respond to universal health insurance?",
-   "authors": [
-    "Liu C",
-    "Chou S",
-    "Lien H",
-    "Deily M E"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103190"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103201",
-   "title": "Export market entry of Chinese SMEs: The role of scale economies and outstanding trade credit",
-   "authors": [
-    "Van Biesebroeck J",
-    "Zheng H"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103201"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103207",
-   "title": "Disclosure and pricing with heterogeneous priors",
-   "authors": [
-    "Pham H"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103207"
-  },
-  {
-   "doi": "10.1016/s0167-7187(25)00090-6",
-   "title": "Editorial Board",
-   "authors": [],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/s0167-7187(25)00090-6"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103185",
-   "title": "Collecting and selling consumer information: Selling mechanisms matter",
-   "authors": [
-    "Bounie D",
-    "Dubus A",
-    "Waelbroeck P"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103185"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103189",
-   "title": "Lost green leaders: Is China's green financial regulation efficient?",
-   "authors": [
-    "Wang W",
-    "Pan Q",
-    "Xie X"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103189"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103146",
-   "title": "Data brokers competition, synergic datasets, and endogenous information value",
-   "authors": [
-    "Abrardi L",
-    "Cambini C",
-    "Pino F"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103146"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103206",
-   "title": "Market definition: A sensitivity analysis",
-   "authors": [
-    "Koh P S"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103206"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103203",
-   "title": "Greening vehicle fleets: A structural analysis of scrappage programs during the financial crisis",
-   "authors": [
-    "Kitano T"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103203"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103208",
-   "title": "Consumer search costs and the provision of service quality",
-   "authors": [
-    "Moraga-González J L",
-    "Sun Y"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103208"
-  },
-  {
-   "doi": "10.1007/s10657-025-09865-9",
-   "title": "The limits of hierarchy in the digital platform era; or, the phenomenon of inverted principal-agency",
-   "authors": [
-    "O’Loughlin P"
-   ],
-   "journal": "European Journal of Law and Economics",
-   "journal_id": "ejle",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1007/s10657-025-09865-9"
-  },
-  {
-   "doi": "10.1007/s10657-025-09860-0",
-   "title": "Political competition and discretionary procedures in public procurement: evidence from Italian data",
-   "authors": [
-    "Cavalieri A"
-   ],
-   "journal": "European Journal of Law and Economics",
-   "journal_id": "ejle",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1007/s10657-025-09860-0"
-  },
-  {
-   "doi": "10.1007/s10657-025-09862-y",
-   "title": "An empirical inquiry into cartel overcharges and cartel fines including an assessment of the EU’s guidelines on cartel fines and damages",
-   "authors": [
-    "Haucap J",
-    "Karacuka M",
-    "Inke H"
-   ],
-   "journal": "European Journal of Law and Economics",
-   "journal_id": "ejle",
-   "date": "2025-12-01",
-   "abstract": "Abstract Utilizing Connor’s International Cartel Database and employing difference-in-differences methodology, we find that market concentration, the number of buyers and cartel duration have significant impacts on cartel overcharges. We also find that the European Commission’s 2006 guidelines on the method of setting fines for cartel infringements seem to have decreased cartel overcharges in the EU. In addition, the EU’s cartel damages directive of 2014 (2014/104/EU) appears to have increased private damage payments. Overall, we find support that these two changes in EU competition policy have a reversing impact on the otherwise increasing trend of cartel overcharges, as these measures tend to make infringements more costly at least in the EU.",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1007/s10657-025-09862-y"
-  },
-  {
-   "doi": "10.1007/s10657-025-09861-z",
-   "title": "Decentralization, politics and political legislation cycles: a test on Italian regions",
-   "authors": [
-    "Padovano F",
-    "Sy Y"
-   ],
-   "journal": "European Journal of Law and Economics",
-   "journal_id": "ejle",
-   "date": "2025-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1007/s10657-025-09861-z"
   }
  ]
 }
