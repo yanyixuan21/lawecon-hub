@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02 02:34",
+ "updated_at": "2026-12-03 07:24",
  "count": 332,
  "articles": [
   {
@@ -11,7 +11,7 @@
    ],
    "journal": "International Review of Law and Economics",
    "journal_id": "irle",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106364"
@@ -28,7 +28,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103346"
@@ -42,10 +42,23 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103348"
+  },
+  {
+   "doi": "10.1016/j.ijindorg.2026.103349",
+   "title": "Asymmetric information, liquidity constraints, and efficient trade",
+   "authors": [
+    "Pommey G"
+   ],
+   "journal": "International Journal of Industrial Organization",
+   "journal_id": "ijio",
+   "date": "2026-12-03",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.ijindorg.2026.103349"
   },
   {
    "doi": "10.1016/j.irle.2026.106349",
@@ -570,19 +583,6 @@
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1007/s11151-026-10075-z"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2026.103349",
-   "title": "Asymmetric Information, Liquidity Constraints, and Efficient Trade",
-   "authors": [
-    "Pommey G"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-11-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2026.103349"
   },
   {
    "doi": "10.1007/s10657-026-09890-2",

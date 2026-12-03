@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02 02:35",
+ "updated_at": "2026-12-03 07:24",
  "doc_count": 332,
  "heat": [
   {
@@ -275,11 +275,11 @@
    "count": 6
   },
   {
-   "term": "third-party",
+   "term": "trade",
    "count": 5
   },
   {
-   "term": "institutions",
+   "term": "third-party",
    "count": 5
   }
  ],
