@@ -1,7 +1,25 @@
 {
- "updated_at": "2026-12-04 07:57",
- "count": 144,
+ "updated_at": "2026-12-04 20:52",
+ "count": 146,
  "articles": [
+  {
+   "doi": "",
+   "title": "Patent Vouchers as Innovation Incentives: Theory and Evidence from Europe",
+   "authors": [
+    "Pierre Dubois",
+    "Paul-Henri Moisson",
+    "Jean Tirole"
+   ],
+   "journal": "HAL",
+   "journal_id": "",
+   "date": "2026-11-29",
+   "abstract": "A patent voucher grants the innovator a transferable right to extend market exclusivity. Although policy interest in such instruments is rising, little is known about their efficiency relative to conventional cash prizes. We develop a theoretical framework to compare the social cost of rewarding innovation with cash versus a voucher. Using comprehensive pharmaceutical sales data from 15 European countries, we provide the first empirical evaluation of voucher schemes. Our results show that in most countries, patent vouchers impose a lower cost in terms of social surplus than the incentive-equivalent cash prizes, largely because post-patent generic competition is imperfect. We also analyze cross-country heterogeneity, the risk of adverse selection, and design considerations such as voucher auctions. Overall, the findings suggest that, if carefully designed, patent vouchers can serve as a valuable complement to existing innovation incentives.",
+   "type": "preprint",
+   "url": "https://openalex.org/works/W7242559458",
+   "scholar_id": "jean-tirole",
+   "scholar_name": "Jean Tirole",
+   "scholar_institution": "Toulouse School of Economics"
+  },
   {
    "doi": "10.1093/restud/rdag122",
    "title": "Meritocracy and Homophily in Collegial Organizations",
@@ -2235,6 +2253,22 @@
    "scholar_id": "fiona-scott-morton",
    "scholar_name": "Fiona Scott Morton",
    "scholar_institution": "Yale University"
+  },
+  {
+   "doi": "10.2139/ssrn.7777660",
+   "title": "Use and Abuse of “Dynamic” in Merger Policy",
+   "authors": [
+    "Nicolas Petit"
+   ],
+   "journal": "SSRN Electronic Journal",
+   "journal_id": "",
+   "date": "2026-01-01",
+   "abstract": "",
+   "type": "preprint",
+   "url": "https://doi.org/10.2139/ssrn.7777660",
+   "scholar_id": "nicolas-petit",
+   "scholar_name": "Nicolas Petit",
+   "scholar_institution": "University of Liège"
   },
   {
    "doi": "10.1093/joclec/nhaf035",

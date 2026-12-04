@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-04 07:57",
- "count": 333,
+ "updated_at": "2026-12-04 20:52",
+ "count": 334,
  "articles": [
   {
    "doi": "10.1016/j.irle.2026.106364",
@@ -72,6 +72,19 @@
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106365"
+  },
+  {
+   "doi": "10.1080/17441056.2026.2753293",
+   "title": "Final offer mechanism in DMCCA: procedural maze or hidden gem?",
+   "authors": [
+    "Lema Abarca C"
+   ],
+   "journal": "European Competition Journal",
+   "journal_id": "ecj",
+   "date": "2026-12-04",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1080/17441056.2026.2753293"
   },
   {
    "doi": "10.1007/s11151-026-10077-x",
