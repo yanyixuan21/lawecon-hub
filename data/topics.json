@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03 07:24",
- "doc_count": 332,
+ "updated_at": "2026-12-04 07:57",
+ "doc_count": 333,
  "heat": [
   {
    "term": "innovation",
@@ -15,6 +15,10 @@
    "count": 17
   },
   {
+   "term": "consumer",
+   "count": 15
+  },
+  {
    "term": "litigation",
    "count": 15
   },
@@ -27,10 +31,6 @@
    "count": 15
   },
   {
-   "term": "consumer",
-   "count": 14
-  },
-  {
    "term": "tax",
    "count": 14
   },
@@ -41,6 +41,10 @@
   {
    "term": "cost",
    "count": 12
+  },
+  {
+   "term": "prices",
+   "count": 11
   },
   {
    "term": "strategic",
@@ -60,10 +64,6 @@
   },
   {
    "term": "private",
-   "count": 10
-  },
-  {
-   "term": "prices",
    "count": 10
   },
   {
@@ -167,6 +167,10 @@
    "count": 7
   },
   {
+   "term": "choice",
+   "count": 6
+  },
+  {
    "term": "higher",
    "count": 6
   },
@@ -176,10 +180,6 @@
   },
   {
    "term": "settlement",
-   "count": 6
-  },
-  {
-   "term": "choice",
    "count": 6
   },
   {
@@ -279,7 +279,7 @@
    "count": 5
   },
   {
-   "term": "third-party",
+   "term": "costly",
    "count": 5
   }
  ],
@@ -360,26 +360,8 @@
     }
    ]
   },
-  "ejle": {
-   "count": 27,
-   "avg_authors": 2.2,
-   "terms": [
-    {
-     "term": "european economics",
-     "count": 3
-    },
-    {
-     "term": "economics",
-     "count": 6
-    },
-    {
-     "term": "european",
-     "count": 3
-    }
-   ]
-  },
   "rio": {
-   "count": 37,
+   "count": 38,
    "avg_authors": 2.2,
    "terms": [
     {
@@ -420,6 +402,24 @@
     },
     {
      "term": "after",
+     "count": 3
+    }
+   ]
+  },
+  "ejle": {
+   "count": 27,
+   "avg_authors": 2.2,
+   "terms": [
+    {
+     "term": "european economics",
+     "count": 3
+    },
+    {
+     "term": "economics",
+     "count": 6
+    },
+    {
+     "term": "european",
      "count": 3
     }
    ]

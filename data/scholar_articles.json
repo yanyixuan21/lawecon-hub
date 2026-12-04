@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03 07:24",
- "count": 143,
+ "updated_at": "2026-12-04 07:57",
+ "count": 144,
  "articles": [
   {
    "doi": "10.1093/restud/rdag122",
@@ -2218,6 +2218,23 @@
    "scholar_id": "nicolas-petit",
    "scholar_name": "Nicolas Petit",
    "scholar_institution": "University of Liège"
+  },
+  {
+   "doi": "10.64153/zpmi4540",
+   "title": "Supplier concentration in German defence procurement",
+   "authors": [
+    "Maria Catarina Louro",
+    "Fiona Scott Morton"
+   ],
+   "journal": "",
+   "journal_id": "",
+   "date": "2026-01-01",
+   "abstract": "This paper provides a descriptive overview of the concentration of suppliers and the market structure in German defence procurement since 2020. Using harmonised procurement records from Wolff et al (2026), we identify the firms observed supplying German defence equipment markets. Because prices and quantities are not consistently comparable across procurement records, our analysis focuses on company-level participation: the number of suppliers active in each market, the breadth of supplier activity across markets, repeated market presence over time and supplier origin. The results show a highly concentrated procurement structure, with limited supplier participation in many markets, substantial supplier specialisation, persistent supplier-market relationships and foreign participation concentrated in selected segments.",
+   "type": "article",
+   "url": "https://doi.org/10.64153/zpmi4540",
+   "scholar_id": "fiona-scott-morton",
+   "scholar_name": "Fiona Scott Morton",
+   "scholar_institution": "Yale University"
   },
   {
    "doi": "10.1093/joclec/nhaf035",
