@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-05 07:49",
- "count": 146,
+ "updated_at": "2026-12-05 20:31",
+ "count": 147,
  "articles": [
   {
    "doi": "",
@@ -2269,6 +2269,22 @@
    "scholar_id": "nicolas-petit",
    "scholar_name": "Nicolas Petit",
    "scholar_institution": "University of Liège"
+  },
+  {
+   "doi": "10.2139/ssrn.7783359",
+   "title": "Data Breaches and Confidentiality: A Revolution in Standing",
+   "authors": [
+    "Daniel J. Solove"
+   ],
+   "journal": "SSRN Electronic Journal",
+   "journal_id": "",
+   "date": "2026-01-01",
+   "abstract": "",
+   "type": "preprint",
+   "url": "https://doi.org/10.2139/ssrn.7783359",
+   "scholar_id": "daniel-solove",
+   "scholar_name": "Daniel Solove",
+   "scholar_institution": "George Washington University"
   },
   {
    "doi": "10.1093/joclec/nhaf035",
