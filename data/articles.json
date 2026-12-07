@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06 20:33",
- "count": 334,
+ "updated_at": "2026-12-07 08:16",
+ "count": 332,
  "articles": [
   {
    "doi": "10.1016/j.irle.2026.106364",
@@ -11,7 +11,7 @@
    ],
    "journal": "International Review of Law and Economics",
    "journal_id": "irle",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106364"
@@ -28,7 +28,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103346"
@@ -42,7 +42,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103348"
@@ -55,7 +55,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103349"
@@ -68,7 +68,7 @@
    ],
    "journal": "International Review of Law and Economics",
    "journal_id": "irle",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106365"
@@ -4668,32 +4668,6 @@
    "abstract": "Abstract This study examines optimal punishment schemes within the economics of crime by introducing offender impulsiveness. Although prior studies have supported the Proportionality Rule, where penalties increase with the severity of crimes in contexts involving multiple criminal opportunities, these models typically assume fully rational offenders. However, recent findings in criminology and behavioral economics suggest that many crimes are impulsive. This study theoretically demonstrates that, within a framework that simultaneously considers multiple offenses and determines the sentence for each, when the penalty differentials across offenses are tightly constrained for normative and institutional reasons, and offender impulsiveness is high, the Proportionality Rule fails to deter serious crimes and is not the optimal punishment rule. As an alternative, this paper proposes a Reduced Penalty Rule that imposes lighter sanctions on serious crimes and demonstrates that it can minimize social costs under specific conditions. This analysis provides theoretical guidance for policy design under law-enforcement resource constraints.",
    "type": "journal-article",
    "url": "https://doi.org/10.1515/rle-2025-0056"
-  },
-  {
-   "doi": "10.1007/s11151-025-10042-0",
-   "title": "Product Assortment Effects of Mergers",
-   "authors": [
-    "Guler A U"
-   ],
-   "journal": "Review of Industrial Organization",
-   "journal_id": "rio",
-   "date": "2025-12-06",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1007/s11151-025-10042-0"
-  },
-  {
-   "doi": "10.1007/s11151-025-10040-2",
-   "title": "The Facebook-Giphy Merger",
-   "authors": [
-    "Spiegel Y"
-   ],
-   "journal": "Review of Industrial Organization",
-   "journal_id": "rio",
-   "date": "2025-12-06",
-   "abstract": "Abstract I examine the Facebook-Giphy merger which the UK Competition and Markets Authority (CMA) blocked in 2022. The CMA’s decision marks the first time that an antitrust agency has blocked a big tech acquisition and suggests that at least some antitrust agencies are willing to take a tougher stance on mergers in the digital sector. The decision has a number of interesting features that I discuss in the paper.",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1007/s11151-025-10040-2"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06 20:33",
- "doc_count": 334,
+ "updated_at": "2026-12-07 08:16",
+ "doc_count": 332,
  "heat": [
   {
    "term": "innovation",
@@ -139,10 +139,6 @@
    "count": 7
   },
   {
-   "term": "product",
-   "count": 7
-  },
-  {
    "term": "dynamic",
    "count": 7
   },
@@ -152,10 +148,6 @@
   },
   {
    "term": "major",
-   "count": 7
-  },
-  {
-   "term": "time",
    "count": 7
   },
   {
@@ -184,6 +176,10 @@
   },
   {
    "term": "china",
+   "count": 6
+  },
+  {
+   "term": "product",
    "count": 6
   },
   {
@@ -236,6 +232,10 @@
   },
   {
    "term": "input",
+   "count": 6
+  },
+  {
+   "term": "time",
    "count": 6
   },
   {
@@ -407,7 +407,7 @@
    ]
   },
   "rio": {
-   "count": 38,
+   "count": 36,
    "avg_authors": 2.2,
    "terms": [
     {
@@ -444,7 +444,7 @@
     },
     {
      "term": "mergers",
-     "count": 4
+     "count": 3
     },
     {
      "term": "after",
