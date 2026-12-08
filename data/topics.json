@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-08 02:02",
- "doc_count": 332,
+ "updated_at": "2026-12-08 18:30",
+ "doc_count": 333,
  "heat": [
   {
    "term": "innovation",
@@ -135,6 +135,10 @@
    "count": 7
   },
   {
+   "term": "framework",
+   "count": 7
+  },
+  {
    "term": "welfare",
    "count": 7
   },
@@ -196,10 +200,6 @@
   },
   {
    "term": "damages",
-   "count": 6
-  },
-  {
-   "term": "framework",
    "count": 6
   },
   {
@@ -360,6 +360,24 @@
     }
    ]
   },
+  "ejle": {
+   "count": 28,
+   "avg_authors": 2.2,
+   "terms": [
+    {
+     "term": "european economics",
+     "count": 3
+    },
+    {
+     "term": "economics",
+     "count": 6
+    },
+    {
+     "term": "european",
+     "count": 3
+    }
+   ]
+  },
   "ecj": {
    "count": 21,
    "avg_authors": 1.6,
@@ -448,24 +466,6 @@
     },
     {
      "term": "after",
-     "count": 3
-    }
-   ]
-  },
-  "ejle": {
-   "count": 27,
-   "avg_authors": 2.2,
-   "terms": [
-    {
-     "term": "european economics",
-     "count": 3
-    },
-    {
-     "term": "economics",
-     "count": 6
-    },
-    {
-     "term": "european",
      "count": 3
     }
    ]

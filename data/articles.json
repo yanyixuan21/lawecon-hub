@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-08 02:01",
- "count": 332,
+ "updated_at": "2026-12-08 18:30",
+ "count": 333,
  "articles": [
   {
    "doi": "10.1016/j.ijindorg.2026.103346",
@@ -55,7 +55,7 @@
    ],
    "journal": "International Review of Law and Economics",
    "journal_id": "irle",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106364"
@@ -68,10 +68,24 @@
    ],
    "journal": "International Review of Law and Economics",
    "journal_id": "irle",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106365"
+  },
+  {
+   "doi": "10.1007/s10657-026-09893-z",
+   "title": "A framework for understanding the optimal use of economic evidence in competition law enforcement",
+   "authors": [
+    "Roldán P",
+    "Bos I"
+   ],
+   "journal": "European Journal of Law and Economics",
+   "journal_id": "ejle",
+   "date": "2026-12-08",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1007/s10657-026-09893-z"
   },
   {
    "doi": "10.1080/17441056.2026.2753293",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 02:02",
+ "updated_at": "2026-12-08 18:30",
  "count": 147,
  "articles": [
   {
@@ -30,7 +30,7 @@
    "journal": "The Review of Economic Studies",
    "journal_id": "",
    "date": "2026-11-17",
-   "abstract": "In collegial organizations, homophily jeopardizes the recruitment of the most talented (“meritocracy”). We analyze the dynamics and welfare properties of an organization whose incumbent members coopt new ones in a forward-looking manner. We identify organizations in which meritocracy is likely to give way to favoritism and entrenchment, and investigate policy interventions (such as affirmative action, quality-based or diversity-based funding, discretionary overruling of majority decisions, blind hiring processes) and their unintended consequences.",
+   "abstract": "In collegial organizations, homophily jeopardizes the recruitment of the most talented (“meritocracy”). We analyse the dynamics and welfare properties of an organization whose incumbent members coopt new ones in a forward-looking manner. We identify organizations in which meritocracy is likely to give way to favouritism and entrenchment, and investigate policy interventions (such as affirmative action, quality-based or diversity-based funding, discretionary overruling of majority decisions, blind hiring processes) and their unintended consequences.",
    "type": "article",
    "url": "https://doi.org/10.1093/restud/rdag122",
    "scholar_id": "jean-tirole",
@@ -466,7 +466,7 @@
     "Wei Zhu",
     "Michael Tian",
     "Yuncheng Duan",
-    "Samuel J. Reisman",
+    "Samuel Reisman",
     "Samantha E Miller",
     "Evan Corden",
     "Maria A. ter Weele",
