@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 08:16",
+ "updated_at": "2026-12-08 02:02",
  "doc_count": 332,
  "heat": [
   {
@@ -284,36 +284,6 @@
   }
  ],
  "profiles": {
-  "irle": {
-   "count": 36,
-   "avg_authors": 2.3,
-   "terms": [
-    {
-     "term": "williamson legacy",
-     "count": 2
-    },
-    {
-     "term": "enforcement",
-     "count": 5
-    },
-    {
-     "term": "social",
-     "count": 3
-    },
-    {
-     "term": "costly",
-     "count": 3
-    },
-    {
-     "term": "judicial",
-     "count": 3
-    },
-    {
-     "term": "firms",
-     "count": 3
-    }
-   ]
-  },
   "ijio": {
    "count": 94,
    "avg_authors": 2.5,
@@ -357,6 +327,36 @@
     {
      "term": "price",
      "count": 9
+    }
+   ]
+  },
+  "irle": {
+   "count": 36,
+   "avg_authors": 2.3,
+   "terms": [
+    {
+     "term": "williamson legacy",
+     "count": 2
+    },
+    {
+     "term": "enforcement",
+     "count": 5
+    },
+    {
+     "term": "social",
+     "count": 3
+    },
+    {
+     "term": "costly",
+     "count": 3
+    },
+    {
+     "term": "judicial",
+     "count": 3
+    },
+    {
+     "term": "firms",
+     "count": 3
     }
    ]
   },

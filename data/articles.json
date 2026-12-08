@@ -1,21 +1,7 @@
 {
- "updated_at": "2026-12-07 08:16",
+ "updated_at": "2026-12-08 02:01",
  "count": 332,
  "articles": [
-  {
-   "doi": "10.1016/j.irle.2026.106364",
-   "title": "The political economy of beliefs: Why fiscal and social conservatives come hand-in-hand",
-   "authors": [
-    "Chen D L",
-    "Lind J T"
-   ],
-   "journal": "International Review of Law and Economics",
-   "journal_id": "irle",
-   "date": "2026-12-07",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.irle.2026.106364"
-  },
   {
    "doi": "10.1016/j.ijindorg.2026.103346",
    "title": "Collusion detection with graph neural networks",
@@ -28,7 +14,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103346"
@@ -42,7 +28,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103348"
@@ -55,10 +41,24 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103349"
+  },
+  {
+   "doi": "10.1016/j.irle.2026.106364",
+   "title": "The political economy of beliefs: Why fiscal and social conservatives come hand-in-hand",
+   "authors": [
+    "Chen D L",
+    "Lind J T"
+   ],
+   "journal": "International Review of Law and Economics",
+   "journal_id": "irle",
+   "date": "2026-12-07",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.irle.2026.106364"
   },
   {
    "doi": "10.1016/j.irle.2026.106365",
