@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-08 18:30",
- "doc_count": 333,
+ "updated_at": "2026-12-09 11:27",
+ "doc_count": 332,
  "heat": [
   {
    "term": "innovation",
@@ -159,11 +159,11 @@
    "count": 7
   },
   {
-   "term": "rule",
-   "count": 7
+   "term": "choice",
+   "count": 6
   },
   {
-   "term": "choice",
+   "term": "auctions",
    "count": 6
   },
   {
@@ -188,10 +188,6 @@
   },
   {
    "term": "search",
-   "count": 6
-  },
-  {
-   "term": "auctions",
    "count": 6
   },
   {
@@ -280,6 +276,10 @@
   },
   {
    "term": "costly",
+   "count": 5
+  },
+  {
+   "term": "hidden",
    "count": 5
   }
  ],
@@ -545,7 +545,7 @@
    "terms": []
   },
   "rle": {
-   "count": 14,
+   "count": 13,
    "avg_authors": 1.8,
    "terms": []
   },

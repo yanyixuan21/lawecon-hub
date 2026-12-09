@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-08 18:30",
- "count": 333,
+ "updated_at": "2026-12-09 11:26",
+ "count": 332,
  "articles": [
   {
    "doi": "10.1016/j.ijindorg.2026.103346",
@@ -14,7 +14,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103346"
@@ -28,7 +28,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103348"
@@ -41,7 +41,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103349"
@@ -55,7 +55,7 @@
    ],
    "journal": "International Review of Law and Economics",
    "journal_id": "irle",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106364"
@@ -68,10 +68,25 @@
    ],
    "journal": "International Review of Law and Economics",
    "journal_id": "irle",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106365"
+  },
+  {
+   "doi": "10.1016/j.ijindorg.2026.103359",
+   "title": "Who bears the loss from technological innovation? Evidence from used car auctions",
+   "authors": [
+    "Che X",
+    "Li T",
+    "Zhao J"
+   ],
+   "journal": "International Journal of Industrial Organization",
+   "journal_id": "ijio",
+   "date": "2026-12-09",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.ijindorg.2026.103359"
   },
   {
    "doi": "10.1007/s10657-026-09893-z",
@@ -497,21 +512,6 @@
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/s0167-7187(26)00105-0"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2026.103359",
-   "title": "Who Bears the Loss from Technological Innovation? Evidence from Used Car Auctions",
-   "authors": [
-    "Che X",
-    "Li T",
-    "Zhao J"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-12-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2026.103359"
   },
   {
    "doi": "10.1007/s10657-026-09892-0",
@@ -4669,19 +4669,6 @@
    "abstract": "Abstract This pilot study explores the feasibility of using Quadratic Voting for Survey Research (QVSR) as an alternative to the traditional Likert scale in a municipal decision-making context. By observing decision-makers’ behavior and voting outcomes, the study provides descriptive evidence on how these two survey methodologies perform in practice. While standard democratic processes often overlook the intensity of citizen preferences, QVSR allows individuals to express preference strength using a limited credit system. In contrast, the Likert scale, though widely used, may be susceptible to response biases and assumptions about sincerity. Previous studies have demonstrated the theoretical and experimental promise of QVSR; this pilot extends that work by assessing its feasibility and practical implementation in a real-world policy environment. Conducted in the Gabba Ward municipality in Brisbane, Australia, the study randomly assigned citizens and policymakers to QVSR or Likert conditions and describes patterns in the alignment between citizen responses and councilor voting. The results are exploratory and intended to inform future, larger-scale evaluations of QVSR’s potential to support more nuanced and representative forms of democratic engagement.",
    "type": "journal-article",
    "url": "https://doi.org/10.1515/rle-2025-0078"
-  },
-  {
-   "doi": "10.1515/rle-2025-0056",
-   "title": "Optimal Punishment Schemes for Impulsive Offenders: The Case for a Reduced Penalty Rule",
-   "authors": [
-    "Kumagae K"
-   ],
-   "journal": "Review of Law &amp; Economics",
-   "journal_id": "rle",
-   "date": "2025-12-08",
-   "abstract": "Abstract This study examines optimal punishment schemes within the economics of crime by introducing offender impulsiveness. Although prior studies have supported the Proportionality Rule, where penalties increase with the severity of crimes in contexts involving multiple criminal opportunities, these models typically assume fully rational offenders. However, recent findings in criminology and behavioral economics suggest that many crimes are impulsive. This study theoretically demonstrates that, within a framework that simultaneously considers multiple offenses and determines the sentence for each, when the penalty differentials across offenses are tightly constrained for normative and institutional reasons, and offender impulsiveness is high, the Proportionality Rule fails to deter serious crimes and is not the optimal punishment rule. As an alternative, this paper proposes a Reduced Penalty Rule that imposes lighter sanctions on serious crimes and demonstrates that it can minimize social costs under specific conditions. This analysis provides theoretical guidance for policy design under law-enforcement resource constraints.",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1515/rle-2025-0056"
   }
  ]
 }
