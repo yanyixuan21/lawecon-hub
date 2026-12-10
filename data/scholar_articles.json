@@ -1,7 +1,24 @@
 {
- "updated_at": "2026-12-10 03:04",
- "count": 147,
+ "updated_at": "2026-12-10 22:48",
+ "count": 148,
  "articles": [
+  {
+   "doi": "10.1016/j.jprocont.2026.103897",
+   "title": "Control of a two-fluid proportioning system using a pinch valve",
+   "authors": [
+    "Delphine Bresch‐Pietri",
+    "Nicolas Petit"
+   ],
+   "journal": "Journal of Process Control",
+   "journal_id": "",
+   "date": "2026-12-09",
+   "abstract": "",
+   "type": "article",
+   "url": "https://doi.org/10.1016/j.jprocont.2026.103897",
+   "scholar_id": "nicolas-petit",
+   "scholar_name": "Nicolas Petit",
+   "scholar_institution": "University of Liège"
+  },
   {
    "doi": "",
    "title": "Patent Vouchers as Innovation Incentives: Theory and Evidence from Europe",
