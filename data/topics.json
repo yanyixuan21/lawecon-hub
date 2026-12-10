@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09 11:27",
- "doc_count": 332,
+ "updated_at": "2026-12-10 03:04",
+ "doc_count": 333,
  "heat": [
   {
    "term": "innovation",
@@ -11,7 +11,7 @@
    "count": 18
   },
   {
-   "term": "costs",
+   "term": "tax",
    "count": 17
   },
   {
@@ -31,16 +31,16 @@
    "count": 15
   },
   {
-   "term": "tax",
-   "count": 14
-  },
-  {
    "term": "firm",
    "count": 12
   },
   {
    "term": "cost",
    "count": 12
+  },
+  {
+   "term": "rules",
+   "count": 11
   },
   {
    "term": "prices",
@@ -56,10 +56,6 @@
   },
   {
    "term": "role",
-   "count": 10
-  },
-  {
-   "term": "rules",
    "count": 10
   },
   {
@@ -281,6 +277,10 @@
   {
    "term": "hidden",
    "count": 5
+  },
+  {
+   "term": "competitive",
+   "count": 5
   }
  ],
  "profiles": {
@@ -361,7 +361,7 @@
    ]
   },
   "ejle": {
-   "count": 28,
+   "count": 29,
    "avg_authors": 2.2,
    "terms": [
     {

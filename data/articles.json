@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09 11:26",
- "count": 332,
+ "updated_at": "2026-12-10 03:04",
+ "count": 333,
  "articles": [
   {
    "doi": "10.1016/j.ijindorg.2026.103346",
@@ -14,7 +14,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103346"
@@ -28,7 +28,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103348"
@@ -41,7 +41,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103349"
@@ -55,7 +55,7 @@
    ],
    "journal": "International Review of Law and Economics",
    "journal_id": "irle",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106364"
@@ -68,7 +68,7 @@
    ],
    "journal": "International Review of Law and Economics",
    "journal_id": "irle",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106365"
@@ -83,10 +83,25 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103359"
+  },
+  {
+   "doi": "10.1007/s10657-026-09895-x",
+   "title": "A novel perspective on tax complexity with implications for its measurement",
+   "authors": [
+    "Diller M",
+    "Kamper M",
+    "Lorenz J"
+   ],
+   "journal": "European Journal of Law and Economics",
+   "journal_id": "ejle",
+   "date": "2026-12-09",
+   "abstract": "Abstract Existing empirical approaches to tax complexity predominantly rely on one-dimensional indicators – most commonly the number of tax rules or compliance costs – despite complexity being widely understood as a multidimensional construct. Building on a systematic review of the literature, we inductively identify ambiguity and the number of rules as the two dimensions that most consistently underlie existing conceptions of tax complexity, and develop a formal model in which complexity is jointly determined by these two dimensions: the number of rules a tax system employs, and the ambiguity that remains once those rules are applied to (relevant) real-life situations. Ambiguity depends not only on the number of rules but also on the scope of situations addressed, the quality of legislation, and taxpayers’ marginal cost of resolving residual ambiguity – determinants that are often difficult to observe directly. We show that because both rule-count-based (i.e., formative) and compliance-cost-based (i.e., reflective) single indicators are contaminated by these same omitted determinants, one-dimensional measurement can produce incomplete or misleading conclusions. Our results are relevant for empirical research that measures tax complexity or uses existing tax-complexity metrics to investigate other research questions.",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1007/s10657-026-09895-x"
   },
   {
    "doi": "10.1007/s10657-026-09893-z",
