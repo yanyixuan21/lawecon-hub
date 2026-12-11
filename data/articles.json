@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10 22:47",
- "count": 333,
+ "updated_at": "2026-12-11 15:08",
+ "count": 332,
  "articles": [
   {
    "doi": "10.1016/j.ijindorg.2026.103346",
@@ -14,7 +14,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103346"
@@ -28,7 +28,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103348"
@@ -41,7 +41,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103349"
@@ -55,7 +55,7 @@
    ],
    "journal": "International Review of Law and Economics",
    "journal_id": "irle",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106364"
@@ -68,7 +68,7 @@
    ],
    "journal": "International Review of Law and Economics",
    "journal_id": "irle",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106365"
@@ -83,7 +83,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103359"
@@ -4669,21 +4669,6 @@
    "abstract": "Abstract Sellers are generally required to disclose “negative” information about hidden defects of the products they sell. By contrast, buyers are generally under no comparable duties to disclose “positive” information about hidden qualities of the products they buy. The leading explanation for the law’s disparate treatment of buyers and sellers is that imposing disclosure duties on buyers would undermine their incentives to acquire costly (but socially useful) information prior to the purchase. This explanation lacks a key step: the failure to correct asymmetric information problems ex post would cause an inverse adverse selection problem ex ante. Uninformed sellers would withdraw from the market and resources would not move to higher-valuing (informed) buyers. In this paper, we develop a model that balances the benefits of information acquisition with the costs of asymmetric information, and study the incentives created by disclosure and non-disclosure rules. We show that when parties can contract around defaults at a cost, the choice of alternative disclosure rules makes a difference. Unlike disclosure rules, non-disclosure default rules yield partially separating equilibria that preserve the buyers’ incentives to acquire information and foster trade opportunities between expert buyers and uninformed sellers.",
    "type": "journal-article",
    "url": "https://doi.org/10.1093/aler/ahaf011"
-  },
-  {
-   "doi": "10.1515/rle-2025-0078",
-   "title": "Does Quadratic Voting for Survey Research Improve Policy-Making and Decision Outcomes?",
-   "authors": [
-    "Bassetti M E",
-    "Chen D L",
-    "Dias G"
-   ],
-   "journal": "Review of Law &amp; Economics",
-   "journal_id": "rle",
-   "date": "2025-12-10",
-   "abstract": "Abstract This pilot study explores the feasibility of using Quadratic Voting for Survey Research (QVSR) as an alternative to the traditional Likert scale in a municipal decision-making context. By observing decision-makers’ behavior and voting outcomes, the study provides descriptive evidence on how these two survey methodologies perform in practice. While standard democratic processes often overlook the intensity of citizen preferences, QVSR allows individuals to express preference strength using a limited credit system. In contrast, the Likert scale, though widely used, may be susceptible to response biases and assumptions about sincerity. Previous studies have demonstrated the theoretical and experimental promise of QVSR; this pilot extends that work by assessing its feasibility and practical implementation in a real-world policy environment. Conducted in the Gabba Ward municipality in Brisbane, Australia, the study randomly assigned citizens and policymakers to QVSR or Likert conditions and describes patterns in the alignment between citizen responses and councilor voting. The results are exploratory and intended to inform future, larger-scale evaluations of QVSR’s potential to support more nuanced and representative forms of democratic engagement.",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1515/rle-2025-0078"
   }
  ]
 }

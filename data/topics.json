@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10 22:48",
- "doc_count": 333,
+ "updated_at": "2026-12-11 15:10",
+ "doc_count": 332,
  "heat": [
   {
    "term": "innovation",
@@ -545,8 +545,8 @@
    "terms": []
   },
   "rle": {
-   "count": 13,
-   "avg_authors": 1.8,
+   "count": 12,
+   "avg_authors": 1.7,
    "terms": []
   },
   "worldcomp": {
