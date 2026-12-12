@@ -1,7 +1,24 @@
 {
- "updated_at": "2026-12-11 15:10",
- "count": 148,
+ "updated_at": "2026-12-12 09:37",
+ "count": 149,
  "articles": [
+  {
+   "doi": "10.1111/eulj.70033",
+   "title": "The Rising Political Instrumentalisation of Competition Law Enforcement",
+   "authors": [
+    "Ariel Ezrachi",
+    "Maciej Bernatt"
+   ],
+   "journal": "European Law Journal",
+   "journal_id": "",
+   "date": "2026-12-11",
+   "abstract": "The politicisation of competition law enforcement has gained prominence in recent years. Competition authorities face mounting external pressure that can undermine their independence and challenge the legitimacy of the discipline. This ongoing process of instrumentalisation, in which enforcement is used as a tool to achieve short‐term political or financial goals, ignores the long‐term negative effects on competitiveness, innovation and consumer welfare. This worrying trend weakens substantive consistency, analytical integrity and trust and opens the door to illicit influence and capture. Its harmful impacts transcend national borders, as once it is normalised in major jurisdictions, others may follow. Confronting this trend is riddled with challenges, not least since it is a by‐product of broader societal and political trends, including the erosion of the rule of law, political accountability and democratic governance.",
+   "type": "article",
+   "url": "https://doi.org/10.1111/eulj.70033",
+   "scholar_id": "ariel-ezrachi",
+   "scholar_name": "Ariel Ezrachi",
+   "scholar_institution": "University of Oxford"
+  },
   {
    "doi": "10.1016/j.jprocont.2026.103897",
    "title": "Control of a two-fluid proportioning system using a pinch valve",
