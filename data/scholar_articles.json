@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14 14:10",
- "count": 149,
+ "updated_at": "2026-12-15 13:58",
+ "count": 150,
  "articles": [
   {
    "doi": "10.1111/eulj.70033",
@@ -195,6 +195,23 @@
    "scholar_id": "tim-wu",
    "scholar_name": "Tim Wu",
    "scholar_institution": "Columbia Law School"
+  },
+  {
+   "doi": "10.54648/cola2026092",
+   "title": "Recalibrating regulation 1/2003: How to restore proportionality in EU remedy",
+   "authors": [
+    "Fiona Scott Morton",
+    "Jasper van den Boom"
+   ],
+   "journal": "Common Market Law Review",
+   "journal_id": "",
+   "date": "2026-10-01",
+   "abstract": "This article highlights the limitations of EU competition law in addressing distortions of competition by entrenched digital monopolies. Regulation 1/2003 allows the European Commission to end anti-competitive behaviour but does not give it adequate tools to restore competition. Therefore, dominant firms tend to retain market power and the ability to reoffend, rendering Article 102 TFEU interventions ineffective in resolving exclusionary abuses, as has been seen in recent enforcement of digital platforms. The article draws lessons from the US debate on antitrust remedies following the Google case to highlight how limitations on remedies weaken the effectiveness of enforcement in the EU, even if the Commission’s power to investigate infringements is superior. The article evaluates three possible improvements: (1) amending EU Treaties – politically and practically difficult; (2) judicial reinterpretation – slow and uncertain; and (3) revising Regulation 1/ 2003 – a pragmatic and effective solution. The article concludes with a proposed revision of Regulation 1/2003, which grants the Commission authority to impose restorative remedies to establish proportionality by balancing effectiveness with minimal intrusion.",
+   "type": "article",
+   "url": "https://doi.org/10.54648/cola2026092",
+   "scholar_id": "fiona-scott-morton",
+   "scholar_name": "Fiona Scott Morton",
+   "scholar_institution": "Yale University"
   },
   {
    "doi": "10.1038/s41593-026-02454-2",

@@ -1,7 +1,66 @@
 {
- "updated_at": "2026-12-14 14:09",
+ "updated_at": "2026-12-15 13:58",
  "count": 332,
  "articles": [
+  {
+   "doi": "10.1016/j.ijindorg.2026.103346",
+   "title": "Collusion detection with graph neural networks",
+   "authors": [
+    "Gomes L",
+    "Kueck J",
+    "Mattes M",
+    "Spindler M",
+    "Zaytsev A"
+   ],
+   "journal": "International Journal of Industrial Organization",
+   "journal_id": "ijio",
+   "date": "2026-12-15",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.ijindorg.2026.103346"
+  },
+  {
+   "doi": "10.1016/j.ijindorg.2026.103348",
+   "title": "Best-Price provision under loss aversion",
+   "authors": [
+    "Altınok A",
+    "Yılmaz M"
+   ],
+   "journal": "International Journal of Industrial Organization",
+   "journal_id": "ijio",
+   "date": "2026-12-15",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.ijindorg.2026.103348"
+  },
+  {
+   "doi": "10.1016/j.ijindorg.2026.103349",
+   "title": "Asymmetric information, liquidity constraints, and efficient trade",
+   "authors": [
+    "Pommey G"
+   ],
+   "journal": "International Journal of Industrial Organization",
+   "journal_id": "ijio",
+   "date": "2026-12-15",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.ijindorg.2026.103349"
+  },
+  {
+   "doi": "10.1016/j.ijindorg.2026.103359",
+   "title": "Who bears the loss from technological innovation? Evidence from used car auctions",
+   "authors": [
+    "Che X",
+    "Li T",
+    "Zhao J"
+   ],
+   "journal": "International Journal of Industrial Organization",
+   "journal_id": "ijio",
+   "date": "2026-12-15",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.ijindorg.2026.103359"
+  },
   {
    "doi": "10.1016/j.irle.2026.106364",
    "title": "The political economy of beliefs: Why fiscal and social conservatives come hand-in-hand",
@@ -28,65 +87,6 @@
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106365"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2026.103346",
-   "title": "Collusion detection with graph neural networks",
-   "authors": [
-    "Gomes L",
-    "Kueck J",
-    "Mattes M",
-    "Spindler M",
-    "Zaytsev A"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-12-13",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2026.103346"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2026.103348",
-   "title": "Best-Price provision under loss aversion",
-   "authors": [
-    "Altınok A",
-    "Yılmaz M"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-12-13",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2026.103348"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2026.103349",
-   "title": "Asymmetric information, liquidity constraints, and efficient trade",
-   "authors": [
-    "Pommey G"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-12-13",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2026.103349"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2026.103359",
-   "title": "Who bears the loss from technological innovation? Evidence from used car auctions",
-   "authors": [
-    "Che X",
-    "Li T",
-    "Zhao J"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-12-13",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2026.103359"
   },
   {
    "doi": "10.1007/s10657-026-09895-x",
