@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16 08:37",
- "count": 331,
+ "updated_at": "2026-12-16 21:05",
+ "count": 332,
  "articles": [
   {
    "doi": "10.1016/j.ijindorg.2026.103346",
@@ -87,6 +87,19 @@
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106365"
+  },
+  {
+   "doi": "10.1093/aler/ahag014",
+   "title": "Citations as Proxies",
+   "authors": [
+    "Mungan M C"
+   ],
+   "journal": "American Law and Economics Review",
+   "journal_id": "aler",
+   "date": "2026-12-16",
+   "abstract": "Abstract Many empirical studies draw inferences from changes in observables like arrests, fines, and tickets, which I collectively call citations. The commonality among these measures is that they are affected by the number of citable events as well as the probability with which each citable event is reported (e.g., the number of offenses as well as the probability with which enforcers arrest an offender). Existing studies make inferences about these two components from observed changes in citations, and the “policing for profit” literature similarly uses such variation to draw conclusions about enforcer incentives. This paper shows that these inferences are not generally warranted. It then demonstrates how articulating the theoretical framework assumed to govern the behaviors and interactions studied in empirical work can reveal and address design flaws, first using a simple Becker-style law enforcement model and then extending to a richer framework useful for difference-in-differences designs.",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1093/aler/ahag014"
   },
   {
    "doi": "10.1007/s10657-026-09895-x",
