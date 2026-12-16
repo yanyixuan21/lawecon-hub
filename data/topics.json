@@ -1,10 +1,14 @@
 {
- "updated_at": "2026-12-15 13:58",
- "doc_count": 332,
+ "updated_at": "2026-12-16 08:37",
+ "doc_count": 331,
  "heat": [
   {
    "term": "innovation",
    "count": 21
+  },
+  {
+   "term": "optimal",
+   "count": 18
   },
   {
    "term": "firms",
@@ -39,10 +43,6 @@
    "count": 12
   },
   {
-   "term": "rules",
-   "count": 11
-  },
-  {
    "term": "prices",
    "count": 11
   },
@@ -52,6 +52,10 @@
   },
   {
    "term": "collusion",
+   "count": 10
+  },
+  {
+   "term": "rules",
    "count": 10
   },
   {
@@ -95,14 +99,6 @@
    "count": 8
   },
   {
-   "term": "value",
-   "count": 8
-  },
-  {
-   "term": "products",
-   "count": 8
-  },
-  {
    "term": "justice",
    "count": 8
   },
@@ -112,6 +108,10 @@
   },
   {
    "term": "across",
+   "count": 8
+  },
+  {
+   "term": "disclosure",
    "count": 8
   },
   {
@@ -136,6 +136,10 @@
   },
   {
    "term": "welfare",
+   "count": 7
+  },
+  {
+   "term": "value",
    "count": 7
   },
   {
@@ -207,6 +211,10 @@
    "count": 6
   },
   {
+   "term": "products",
+   "count": 6
+  },
+  {
    "term": "theory",
    "count": 6
   },
@@ -247,10 +255,6 @@
    "count": 6
   },
   {
-   "term": "contract",
-   "count": 6
-  },
-  {
    "term": "italian",
    "count": 6
   },
@@ -272,10 +276,6 @@
   },
   {
    "term": "costly",
-   "count": 5
-  },
-  {
-   "term": "hidden",
    "count": 5
   },
   {
@@ -471,7 +471,7 @@
    ]
   },
   "aler": {
-   "count": 25,
+   "count": 24,
    "avg_authors": 2.2,
    "terms": [
     {
@@ -488,10 +488,6 @@
     },
     {
      "term": "experiment",
-     "count": 3
-    },
-    {
-     "term": "disclosure",
      "count": 3
     },
     {

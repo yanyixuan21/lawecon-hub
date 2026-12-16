@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15 13:58",
- "count": 332,
+ "updated_at": "2026-12-16 08:37",
+ "count": 331,
  "articles": [
   {
    "doi": "10.1016/j.ijindorg.2026.103346",
@@ -14,7 +14,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103346"
@@ -28,7 +28,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103348"
@@ -41,7 +41,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103349"
@@ -56,7 +56,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103359"
@@ -70,7 +70,7 @@
    ],
    "journal": "International Review of Law and Economics",
    "journal_id": "irle",
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106364"
@@ -83,7 +83,7 @@
    ],
    "journal": "International Review of Law and Economics",
    "journal_id": "irle",
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106365"
@@ -4653,22 +4653,6 @@
    "abstract": "Abstract This paper explores the identity and contributions of the German Law and Economics Association (GLEA) within the broader European Law &amp; Economics landscape. We examine GLEA’s distinctive features, its role in bridging economics and legal scholarship, and consider whether a unique “European” approach to law and economics exists.",
    "type": "journal-article",
    "url": "https://doi.org/10.1007/s10657-025-09866-8"
-  },
-  {
-   "doi": "10.1093/aler/ahaf011",
-   "title": "The Value of Silence: Optimal Disclosure Default Rules in Contract Law",
-   "authors": [
-    "Dari-Mattiacci G",
-    "Onderstal S",
-    "Parisi F",
-    "Singh R"
-   ],
-   "journal": "American Law And Economics Review",
-   "journal_id": "aler",
-   "date": "2025-12-15",
-   "abstract": "Abstract Sellers are generally required to disclose “negative” information about hidden defects of the products they sell. By contrast, buyers are generally under no comparable duties to disclose “positive” information about hidden qualities of the products they buy. The leading explanation for the law’s disparate treatment of buyers and sellers is that imposing disclosure duties on buyers would undermine their incentives to acquire costly (but socially useful) information prior to the purchase. This explanation lacks a key step: the failure to correct asymmetric information problems ex post would cause an inverse adverse selection problem ex ante. Uninformed sellers would withdraw from the market and resources would not move to higher-valuing (informed) buyers. In this paper, we develop a model that balances the benefits of information acquisition with the costs of asymmetric information, and study the incentives created by disclosure and non-disclosure rules. We show that when parties can contract around defaults at a cost, the choice of alternative disclosure rules makes a difference. Unlike disclosure rules, non-disclosure default rules yield partially separating equilibria that preserve the buyers’ incentives to acquire information and foster trade opportunities between expert buyers and uninformed sellers.",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1093/aler/ahaf011"
   }
  ]
 }

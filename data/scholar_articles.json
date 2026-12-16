@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15 13:58",
+ "updated_at": "2026-12-16 08:37",
  "count": 150,
  "articles": [
   {
@@ -147,7 +147,7 @@
     "Allison E. Ashley‐Koch",
     "Ornit Chiba‐Falek"
    ],
-   "journal": "Alzheimer s & Dementia",
+   "journal": "Alzheimer's & Dementia",
    "journal_id": "",
    "date": "2026-11-01",
    "abstract": "INTRODUCTION: Late-onset Alzheimer's disease (LOAD) is biologically heterogeneous, and apolipoprotein E (APOE) ε4-associated risk varies across ancestries. We investigated molecular mechanisms underlying LOAD and APOE ε4 effects in African ancestry (AA) individuals. METHODS: Multiomic single-cell transcriptomic and chromatin accessibility profiles were generated from AA brains and integrated to identify differentially expressed genes (DEGs), enriched pathways, transcription factor-cis-regulatory element-DEG (TF-cCRE-DEG) regulatory trios, and variant-disrupted regulatory networks. RESULTS: Glial subpopulations were enriched for APOE genotype-dependent DEGs, whereas neuronal subtypes exhibited predominantly APOE-independent LOAD-associated expression changes. APOE expression was upregulated in a microglial subtype of ε4 non-carriers (ε3/ε3). APOE ε4 carriers (ε3/ε4) showed impaired ribosomal and translational pathways, including L13a/GAIT, in specific glial populations. Integration of multiomic data identified numerous LOAD-associated TF-cCRE-DEG trios, particularly in glutamatergic neurons, including prostaglandin D synthase gene regulatory networks. Predicted regulatory-disrupting variants defined TF-cCRE-DEG-single-nucleotide variant quartets. DISCUSSION: These findings provide mechanistic insight into APOE-mediated LOAD risk and non-coding regulatory variation in AA populations, highlighting potential precision therapeutic targets.",
@@ -156,22 +156,6 @@
    "scholar_id": "gregory-crawford",
    "scholar_name": "Gregory Crawford",
    "scholar_institution": "University of Zurich"
-  },
-  {
-   "doi": "10.1086/743388",
-   "title": "Safe Spaces: Shelters or Tribes?",
-   "authors": [
-    "Jean Tirole"
-   ],
-   "journal": "Journal of Political Economy",
-   "journal_id": "",
-   "date": "2026-10-27",
-   "abstract": "",
-   "type": "article",
-   "url": "https://doi.org/10.1086/743388",
-   "scholar_id": "jean-tirole",
-   "scholar_name": "Jean Tirole",
-   "scholar_institution": "Toulouse School of Economics"
   },
   {
    "doi": "10.1038/s44284-026-00536-7",
@@ -550,6 +534,22 @@
    "scholar_id": "jorge-padilla",
    "scholar_name": "Jorge Padilla",
    "scholar_institution": "Compass Lexecon"
+  },
+  {
+   "doi": "10.1086/743388",
+   "title": "Safe Spaces: Shelters or Tribes?",
+   "authors": [
+    "Jean Tirole"
+   ],
+   "journal": "Journal of Political Economy",
+   "journal_id": "",
+   "date": "2026-07-31",
+   "abstract": "",
+   "type": "article",
+   "url": "https://doi.org/10.1086/743388",
+   "scholar_id": "jean-tirole",
+   "scholar_name": "Jean Tirole",
+   "scholar_institution": "Toulouse School of Economics"
   },
   {
    "doi": "10.1007/s00712-026-00924-6",
