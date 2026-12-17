@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16 21:05",
- "count": 332,
+ "updated_at": "2026-12-17 05:54",
+ "count": 331,
  "articles": [
   {
    "doi": "10.1016/j.ijindorg.2026.103346",
@@ -14,7 +14,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103346"
@@ -28,7 +28,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103348"
@@ -41,7 +41,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103349"
@@ -56,7 +56,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103359"
@@ -70,7 +70,7 @@
    ],
    "journal": "International Review of Law and Economics",
    "journal_id": "irle",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106364"
@@ -83,7 +83,7 @@
    ],
    "journal": "International Review of Law and Economics",
    "journal_id": "irle",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106365"
@@ -4653,19 +4653,6 @@
    "abstract": "Abstract Deterrence and retribution are among the most significant motives for punishing offenders. Using experimental data, we analyze whether enforcers in a deterrence-and-retribution regime punish offenders differently than enforcers in a retribution-only regime. In contrast to previous results, we find that the deterrence potential is a significant motive for punishment. The possibility of deterrence increases the average sanction by 50% and the probability that an enforcer will punish by 40%. Exploring how punishment changes when potential offenders learn the injunctive social norm regarding the offense before their violation decision, we find that the punishment probability increases only in the deterrence-and-retribution regime but not in the retribution-only one. The interaction of punishment and social norms depends on the punishment motive.",
    "type": "journal-article",
    "url": "https://doi.org/10.1093/aler/ahaf018"
-  },
-  {
-   "doi": "10.1007/s10657-025-09866-8",
-   "title": "The German Law and Economics Association and the evolution of European Law and Economics",
-   "authors": [
-    "Sarel R"
-   ],
-   "journal": "European Journal of Law and Economics",
-   "journal_id": "ejle",
-   "date": "2025-12-16",
-   "abstract": "Abstract This paper explores the identity and contributions of the German Law and Economics Association (GLEA) within the broader European Law &amp; Economics landscape. We examine GLEA’s distinctive features, its role in bridging economics and legal scholarship, and consider whether a unique “European” approach to law and economics exists.",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1007/s10657-025-09866-8"
   }
  ]
 }

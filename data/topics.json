@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16 21:06",
- "doc_count": 332,
+ "updated_at": "2026-12-17 05:55",
+ "doc_count": 331,
  "heat": [
   {
    "term": "innovation",
@@ -59,16 +59,16 @@
    "count": 10
   },
   {
-   "term": "role",
-   "count": 10
-  },
-  {
    "term": "private",
    "count": 10
   },
   {
    "term": "judges",
    "count": 10
+  },
+  {
+   "term": "role",
+   "count": 9
   },
   {
    "term": "industry",
@@ -387,20 +387,16 @@
    ]
   },
   "ejle": {
-   "count": 29,
+   "count": 28,
    "avg_authors": 2.2,
    "terms": [
     {
      "term": "european economics",
-     "count": 3
+     "count": 2
     },
     {
      "term": "economics",
-     "count": 6
-    },
-    {
-     "term": "european",
-     "count": 3
+     "count": 4
     }
    ]
   },
