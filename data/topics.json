@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17 05:55",
+ "updated_at": "2026-12-17 13:10",
  "doc_count": 331,
  "heat": [
   {
@@ -386,20 +386,6 @@
     }
    ]
   },
-  "ejle": {
-   "count": 28,
-   "avg_authors": 2.2,
-   "terms": [
-    {
-     "term": "european economics",
-     "count": 2
-    },
-    {
-     "term": "economics",
-     "count": 4
-    }
-   ]
-  },
   "ecj": {
    "count": 21,
    "avg_authors": 1.6,
@@ -489,6 +475,20 @@
     {
      "term": "after",
      "count": 3
+    }
+   ]
+  },
+  "ejle": {
+   "count": 28,
+   "avg_authors": 2.2,
+   "terms": [
+    {
+     "term": "european economics",
+     "count": 2
+    },
+    {
+     "term": "economics",
+     "count": 4
     }
    ]
   },
