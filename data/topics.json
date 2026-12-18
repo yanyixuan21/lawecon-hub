@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17 22:07",
- "doc_count": 331,
+ "updated_at": "2026-12-18 05:26",
+ "doc_count": 330,
  "heat": [
   {
    "term": "innovation",
@@ -131,10 +131,6 @@
    "count": 7
   },
   {
-   "term": "among",
-   "count": 7
-  },
-  {
    "term": "framework",
    "count": 7
   },
@@ -168,6 +164,10 @@
   },
   {
    "term": "choice",
+   "count": 6
+  },
+  {
+   "term": "among",
    "count": 6
   },
   {
@@ -361,7 +361,7 @@
    ]
   },
   "aler": {
-   "count": 25,
+   "count": 24,
    "avg_authors": 2.1,
    "terms": [
     {

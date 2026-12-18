@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17 22:07",
- "count": 331,
+ "updated_at": "2026-12-18 05:26",
+ "count": 330,
  "articles": [
   {
    "doi": "10.1016/j.ijindorg.2026.103346",
@@ -14,7 +14,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103346"
@@ -28,7 +28,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103348"
@@ -41,7 +41,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103349"
@@ -56,7 +56,7 @@
    ],
    "journal": "International Journal of Industrial Organization",
    "journal_id": "ijio",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103359"
@@ -70,7 +70,7 @@
    ],
    "journal": "International Review of Law and Economics",
    "journal_id": "irle",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106364"
@@ -83,7 +83,7 @@
    ],
    "journal": "International Review of Law and Economics",
    "journal_id": "irle",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106365"
@@ -4638,21 +4638,6 @@
    "abstract": "Abstract We consider a two-tier industry with an upstream monopolist that charges linear input prices to downstream Stackelberg duopolists. We show that a second-mover advantage occurs in the downstream market under quantity competition and a first-mover advantage occurs in the downstream market under price competition if the upstream monopolist determines the input prices for the downstream leader and the downstream follower sequentially. If there are two-part tariff input prices, the reversal result under sequential pricing may occur under quantity competition but not under price competition.",
    "type": "journal-article",
    "url": "https://doi.org/10.1007/s11151-025-10039-9"
-  },
-  {
-   "doi": "10.1093/aler/ahaf018",
-   "title": "Deterrent and Retributive Punishment: Evidence on Their Relative Importance and the Influence of Social Norms",
-   "authors": [
-    "Baumann F",
-    "Friehe T",
-    "Langenbach P"
-   ],
-   "journal": "American Law And Economics Review",
-   "journal_id": "aler",
-   "date": "2025-12-17",
-   "abstract": "Abstract Deterrence and retribution are among the most significant motives for punishing offenders. Using experimental data, we analyze whether enforcers in a deterrence-and-retribution regime punish offenders differently than enforcers in a retribution-only regime. In contrast to previous results, we find that the deterrence potential is a significant motive for punishment. The possibility of deterrence increases the average sanction by 50% and the probability that an enforcer will punish by 40%. Exploring how punishment changes when potential offenders learn the injunctive social norm regarding the offense before their violation decision, we find that the punishment probability increases only in the deterrence-and-retribution regime but not in the retribution-only one. The interaction of punishment and social norms depends on the punishment motive.",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1093/aler/ahaf018"
   }
  ]
 }
