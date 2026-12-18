@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18 05:26",
- "count": 150,
+ "updated_at": "2026-12-18 12:49",
+ "count": 151,
  "articles": [
   {
    "doi": "10.1111/eulj.70033",
@@ -35,6 +35,23 @@
    "scholar_id": "nicolas-petit",
    "scholar_name": "Nicolas Petit",
    "scholar_institution": "University of Liège"
+  },
+  {
+   "doi": "10.1515/9780691294544",
+   "title": "Rethinking Innovation: How Knowledge-Sharing Organizations Are Shaping the Twenty-First Century",
+   "authors": [
+    "Josh Lerner",
+    "Jean Tirole"
+   ],
+   "journal": "Princeton University Press eBooks",
+   "journal_id": "",
+   "date": "2026-12-08",
+   "abstract": "",
+   "type": "book",
+   "url": "https://doi.org/10.1515/9780691294544",
+   "scholar_id": "jean-tirole",
+   "scholar_name": "Jean Tirole",
+   "scholar_institution": "Toulouse School of Economics"
   },
   {
    "doi": "",
@@ -1032,7 +1049,7 @@
     "Boxun Li",
     "Kevin T. Hagy",
     "Alexias Safi",
-    "M Beer",
+    "Michael A. Beer",
     "Alejandro Barrera",
     "Sara Geraghty",
     "Ruhi Rai",
@@ -1576,7 +1593,7 @@
    "doi": "10.2139/ssrn.6243659",
    "title": "Antitrust Law's Breakup Obsession",
    "authors": [
-    "Herbert Hovenkamp"
+    "Herbert J. Hovenkamp"
    ],
    "journal": "SSRN Electronic Journal",
    "journal_id": "",
@@ -1592,7 +1609,7 @@
    "doi": "10.2139/ssrn.6318841",
    "title": "Cartel Management Services",
    "authors": [
-    "Herbert Hovenkamp",
+    "Herbert J. Hovenkamp",
     "Thibault Schrepel"
    ],
    "journal": "SSRN Electronic Journal",
@@ -1609,7 +1626,7 @@
    "doi": "10.2139/ssrn.6934218",
    "title": "Antitrust's Controversy with Disruption",
    "authors": [
-    "Herbert Hovenkamp"
+    "Herbert J. Hovenkamp"
    ],
    "journal": "SSRN Electronic Journal",
    "journal_id": "",
@@ -1625,7 +1642,7 @@
    "doi": "10.2139/ssrn.7383098",
    "title": "Antitrust Remedies for Tech Monopoly",
    "authors": [
-    "Herbert Hovenkamp"
+    "Herbert J. Hovenkamp"
    ],
    "journal": "SSRN Electronic Journal",
    "journal_id": "",
@@ -2066,7 +2083,7 @@
    "doi": "10.2139/ssrn.6977058",
    "title": "HSR and the Quality of Merger Policy",
    "authors": [
-    "Herbert Hovenkamp"
+    "Herbert J. Hovenkamp"
    ],
    "journal": "SSRN Electronic Journal",
    "journal_id": "",
@@ -2114,7 +2131,7 @@
    "doi": "10.2139/ssrn.7682005",
    "title": "Regulation and the Science of the Constitution",
    "authors": [
-    "Herbert Hovenkamp"
+    "Herbert J. Hovenkamp"
    ],
    "journal": "SSRN Electronic Journal",
    "journal_id": "",
@@ -2131,7 +2148,7 @@
    "title": "The Antitrust Modernization Commission Report at Twenty Years and the Path Forward",
    "authors": [
     "Dennis W. Carlton",
-    "Herbert Hovenkamp"
+    "Herbert J. Hovenkamp"
    ],
    "journal": "SSRN Electronic Journal",
    "journal_id": "",
