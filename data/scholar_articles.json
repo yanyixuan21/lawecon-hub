@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19 05:15",
- "count": 151,
+ "updated_at": "2026-12-19 12:12",
+ "count": 153,
  "articles": [
   {
    "doi": "10.1111/eulj.70033",
@@ -52,6 +52,30 @@
    "scholar_id": "jean-tirole",
    "scholar_name": "Jean Tirole",
    "scholar_institution": "Toulouse School of Economics"
+  },
+  {
+   "doi": "10.1002/alz.71902",
+   "title": "TOX‐AD preclinical program: Exposome effects of environmental neurotoxicants on brain aging and Alzheimer's disease",
+   "authors": [
+    "Juliet A. Moncaster",
+    "Kelly Bakulski",
+    "Kiran Bhaskar",
+    "Leandro Ceotto Freitas‐Lima",
+    "Kevin P. Kotredes",
+    "Rachel K. Morgan",
+    "Dana C. Dolinoy",
+    "Hao Wang",
+    "等"
+   ],
+   "journal": "Alzheimer's & Dementia",
+   "journal_id": "",
+   "date": "2026-12-01",
+   "abstract": "Alzheimer's disease (AD) and related dementias (ADRD) are chronic and progressive diseases characterized by cognitive impairment. The majority of AD/ADRD cases are sporadic, for which environmental factors known as the \"exposome\" likely play a role. Neurotoxicants, including metals/metalloids (e.g., lead [Pb], cadmium [Cd], arsenic [As]), microplastics, and wildfire smoke particles enter the body and distribute in the brain, disrupting brain development and function. National Institutes of Health initiatives have targeted the exposome for AD/ADRD prevention and intervention with new programs. The TOX-AD program is organized around three consortia supported by the National Institute on Aging (NIA): preclinical/mouse models, clinical/human cohorts, and cell based/human IPSCs and organoids. The preclinical TOX-AD consortium will facilitate underlying mechanistic research by which genetics and exposome affect brain health, aging, and AD/ADRD pathobiology. Here we describe the multi-institutional preclinical programs focused on (1) exposure to Pb, Cd, As, microplastics, and wildfire smoke; (2) use of new humanized LOAD3 mouse models and different background strains to evaluate gene-by-environment interactions; and (3) human validation.",
+   "type": "review",
+   "url": "https://doi.org/10.1002/alz.71902",
+   "scholar_id": "gregory-crawford",
+   "scholar_name": "Gregory Crawford",
+   "scholar_institution": "University of Zurich"
   },
   {
    "doi": "",
@@ -2353,6 +2377,23 @@
    "scholar_id": "daniel-solove",
    "scholar_name": "Daniel Solove",
    "scholar_institution": "George Washington University"
+  },
+  {
+   "doi": "10.2139/ssrn.7839320",
+   "title": "Algorithmic Coordination Case Law: A Ten-Year Stock Taking and Emerging Guardrails",
+   "authors": [
+    "Michal S. Gal",
+    "Inge Graef"
+   ],
+   "journal": "SSRN Electronic Journal",
+   "journal_id": "",
+   "date": "2026-01-01",
+   "abstract": "",
+   "type": "preprint",
+   "url": "https://doi.org/10.2139/ssrn.7839320",
+   "scholar_id": "inge-graef",
+   "scholar_name": "Inge Graef",
+   "scholar_institution": "Tilburg University"
   },
   {
    "doi": "10.1093/joclec/nhaf035",
