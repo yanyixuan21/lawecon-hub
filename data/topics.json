@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23 13:55",
- "doc_count": 330,
+ "updated_at": "2026-12-23 22:59",
+ "doc_count": 331,
  "heat": [
   {
    "term": "innovation",
@@ -99,6 +99,10 @@
    "count": 8
   },
   {
+   "term": "dynamic",
+   "count": 8
+  },
+  {
    "term": "justice",
    "count": 8
   },
@@ -140,10 +144,6 @@
   },
   {
    "term": "value",
-   "count": 7
-  },
-  {
-   "term": "dynamic",
    "count": 7
   },
   {
@@ -285,7 +285,7 @@
  ],
  "profiles": {
   "ijio": {
-   "count": 94,
+   "count": 95,
    "avg_authors": 2.5,
    "terms": [
     {

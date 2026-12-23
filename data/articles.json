@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23 13:54",
- "count": 330,
+ "updated_at": "2026-12-23 22:59",
+ "count": 331,
  "articles": [
   {
    "doi": "10.1016/j.ijindorg.2026.103346",
@@ -553,6 +553,19 @@
    "abstract": "Abstract The estimation of cartel overcharges under the EU Damages Directive relies heavily on econometric methods, with the before-during-after framework being among the most widely applied techniques recommended by the European Commission’s Practical Guide on Quantifying Harm. This article identifies a systematic source of estimation bias in this framework that has received insufficient attention in both the academic literature and judicial practice: time-varying unobserved effects. These latent temporal dynamics, such as innovation rents or gradual market shifts, influence prices independently of cartel activity but cannot be directly measured. If not properly controlled for, they distort the estimated cartel overcharge and can lead to erroneous damage awards. The article formally derives the conditions under which such a bias arises and shows that its direction and magnitude depend on the temporal structure of the unobserved effects and the specific benchmark design. Using Monte Carlo simulations based on randomly generated price data, the analysis indicates that including time polynomials can substantially reduce this bias, whereas omitting them tends to produce systematic over- or underestimation of cartel overcharges. Conversely, their precautionary inclusion absent such dynamics does not introduce systematic bias but lowers estimation precision. The polynomial degree must nonetheless be chosen with care, as an overly flexible trend can absorb genuine cartel-period variation or impose spurious curvature and thereby distort the estimated overcharge. The article further proposes diagnostic tools for detecting unobserved temporal patterns and derives practical recommendations for courts, economic experts, and legal practitioners involved in cartel damage proceedings.",
    "type": "journal-article",
    "url": "https://doi.org/10.1007/s10657-026-09892-0"
+  },
+  {
+   "doi": "10.1016/j.ijindorg.2026.103360",
+   "title": "Fast and simple inner-loop algorithms of static / dynamic BLP estimations",
+   "authors": [
+    "Fukasawa T"
+   ],
+   "journal": "International Journal of Industrial Organization",
+   "journal_id": "ijio",
+   "date": "2026-12-01",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.ijindorg.2026.103360"
   },
   {
    "doi": "10.1007/s11151-026-10074-0",
