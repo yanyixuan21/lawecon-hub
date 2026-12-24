@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24 06:09",
- "count": 154,
+ "updated_at": "2026-12-24 13:57",
+ "count": 156,
  "articles": [
   {
    "doi": "10.1111/eulj.70033",
@@ -49,6 +49,23 @@
    "abstract": "",
    "type": "book",
    "url": "https://doi.org/10.1515/9780691294544",
+   "scholar_id": "jean-tirole",
+   "scholar_name": "Jean Tirole",
+   "scholar_institution": "Toulouse School of Economics"
+  },
+  {
+   "doi": "10.3917/comm.196.0079",
+   "title": "Finance : l’Europe doit reprendre la main",
+   "authors": [
+    "Jean Tirole",
+    "Karine Van der Straeten"
+   ],
+   "journal": "Commentaire",
+   "journal_id": "",
+   "date": "2026-12-03",
+   "abstract": "Face aux crypto-actifs et à la dérégulation américaine, l’Europe doit retrouver une autonomie financière et numérique. Le risque financier est profondément transformé par les nouvelles technologies – numérisation des paiements, crypto-actifs, stablecoins, automatisation des marchés et cyberattaques –, mais aussi par le relâchement de la supervision financière aux États-Unis, qui accroît les risques de contagion mondiale. La finance est devenue un terrain central de l’innovation technologique, mais aussi de la dépendance stratégique. Pour l’Europe, l’enjeu est de ne pas laisser son infrastructure monétaire et financière dépendre de solutions privées ou étrangères. Elle doit construire des alternatives publiques et sûres, notamment dans les paiements et les infrastructures numériques critiques. J. T. & K. V. d . S.",
+   "type": "article",
+   "url": "https://doi.org/10.3917/comm.196.0079",
    "scholar_id": "jean-tirole",
    "scholar_name": "Jean Tirole",
    "scholar_institution": "Toulouse School of Economics"
@@ -650,6 +667,22 @@
    "scholar_id": "gregory-crawford",
    "scholar_name": "Gregory Crawford",
    "scholar_institution": "University of Zurich"
+  },
+  {
+   "doi": "10.1126/science.aei9754",
+   "title": "Does AI work for us, or do we work for AI? The Reverse Centaur’s Guide to Life After AI Cory Doctorow MCD, 2026. 240 pp.",
+   "authors": [
+    "Tim Wu"
+   ],
+   "journal": "Science",
+   "journal_id": "",
+   "date": "2026-07-09",
+   "abstract": "There is little enthusiasm for a technology that turns human users into “reverse centaurs,” argues a critic",
+   "type": "book-review",
+   "url": "https://doi.org/10.1126/science.aei9754",
+   "scholar_id": "tim-wu",
+   "scholar_name": "Tim Wu",
+   "scholar_institution": "Columbia Law School"
   },
   {
    "doi": "",
