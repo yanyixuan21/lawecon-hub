@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24 13:57",
- "doc_count": 331,
+ "updated_at": "2026-12-24 22:58",
+ "doc_count": 332,
  "heat": [
   {
    "term": "innovation",
@@ -151,6 +151,10 @@
    "count": 7
   },
   {
+   "term": "size",
+   "count": 7
+  },
+  {
    "term": "major",
    "count": 7
   },
@@ -267,10 +271,6 @@
    "count": 6
   },
   {
-   "term": "size",
-   "count": 6
-  },
-  {
    "term": "costly",
    "count": 5
   },
@@ -285,7 +285,7 @@
  ],
  "profiles": {
   "irle": {
-   "count": 36,
+   "count": 37,
    "avg_authors": 2.3,
    "terms": [
     {
