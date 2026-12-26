@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-26 05:57",
+ "updated_at": "2026-12-26 13:09",
  "count": 156,
  "articles": [
+  {
+   "doi": "10.1002/alz.71902",
+   "title": "TOX‐AD preclinical program: Exposome effects of environmental neurotoxicants on brain aging and Alzheimer's disease",
+   "authors": [
+    "Juliet A. Moncaster",
+    "Kelly Bakulski",
+    "Kiran Bhaskar",
+    "Leandro Ceotto Freitas‐Lima",
+    "Kevin P. Kotredes",
+    "Rachel K. Morgan",
+    "Dana C. Dolinoy",
+    "Hao Wang",
+    "等"
+   ],
+   "journal": "Alzheimer's & Dementia",
+   "journal_id": "",
+   "date": "2026-12-17",
+   "abstract": "Alzheimer's disease (AD) and related dementias (ADRD) are chronic and progressive diseases characterized by cognitive impairment. The majority of AD/ADRD cases are sporadic, for which environmental factors known as the \"exposome\" likely play a role. Neurotoxicants, including metals/metalloids (e.g., lead [Pb], cadmium [Cd], arsenic [As]), microplastics, and wildfire smoke particles enter the body and distribute in the brain, disrupting brain development and function. National Institutes of Health initiatives have targeted the exposome for AD/ADRD prevention and intervention with new programs. The TOX-AD program is organized around three consortia supported by the National Institute on Aging (NIA): preclinical/mouse models, clinical/human cohorts, and cell based/human IPSCs and organoids. The preclinical TOX-AD consortium will facilitate underlying mechanistic research by which genetics and exposome affect brain health, aging, and AD/ADRD pathobiology. Here we describe the multi-institutional preclinical programs focused on (1) exposure to Pb, Cd, As, microplastics, and wildfire smoke; (2) use of new humanized LOAD3 mouse models and different background strains to evaluate gene-by-environment interactions; and (3) human validation.",
+   "type": "review",
+   "url": "https://doi.org/10.1002/alz.71902",
+   "scholar_id": "gregory-crawford",
+   "scholar_name": "Gregory Crawford",
+   "scholar_institution": "University of Zurich"
+  },
   {
    "doi": "10.1111/eulj.70033",
    "title": "The Rising Political Instrumentalisation of Competition Law Enforcement",
@@ -71,30 +95,6 @@
    "scholar_institution": "Toulouse School of Economics"
   },
   {
-   "doi": "10.1002/alz.71902",
-   "title": "TOX‐AD preclinical program: Exposome effects of environmental neurotoxicants on brain aging and Alzheimer's disease",
-   "authors": [
-    "Juliet A. Moncaster",
-    "Kelly Bakulski",
-    "Kiran Bhaskar",
-    "Leandro Ceotto Freitas‐Lima",
-    "Kevin P. Kotredes",
-    "Rachel K. Morgan",
-    "Dana C. Dolinoy",
-    "Hao Wang",
-    "等"
-   ],
-   "journal": "Alzheimer's & Dementia",
-   "journal_id": "",
-   "date": "2026-12-01",
-   "abstract": "Alzheimer's disease (AD) and related dementias (ADRD) are chronic and progressive diseases characterized by cognitive impairment. The majority of AD/ADRD cases are sporadic, for which environmental factors known as the \"exposome\" likely play a role. Neurotoxicants, including metals/metalloids (e.g., lead [Pb], cadmium [Cd], arsenic [As]), microplastics, and wildfire smoke particles enter the body and distribute in the brain, disrupting brain development and function. National Institutes of Health initiatives have targeted the exposome for AD/ADRD prevention and intervention with new programs. The TOX-AD program is organized around three consortia supported by the National Institute on Aging (NIA): preclinical/mouse models, clinical/human cohorts, and cell based/human IPSCs and organoids. The preclinical TOX-AD consortium will facilitate underlying mechanistic research by which genetics and exposome affect brain health, aging, and AD/ADRD pathobiology. Here we describe the multi-institutional preclinical programs focused on (1) exposure to Pb, Cd, As, microplastics, and wildfire smoke; (2) use of new humanized LOAD3 mouse models and different background strains to evaluate gene-by-environment interactions; and (3) human validation.",
-   "type": "review",
-   "url": "https://doi.org/10.1002/alz.71902",
-   "scholar_id": "gregory-crawford",
-   "scholar_name": "Gregory Crawford",
-   "scholar_institution": "University of Zurich"
-  },
-  {
    "doi": "",
    "title": "Patent Vouchers as Innovation Incentives: Theory and Evidence from Europe",
    "authors": [
@@ -111,6 +111,28 @@
    "scholar_id": "jean-tirole",
    "scholar_name": "Jean Tirole",
    "scholar_institution": "Toulouse School of Economics"
+  },
+  {
+   "doi": "10.1002/alz.72020",
+   "title": "Integrative single‐cell multi‐omics of African ancestry Alzheimer's disease brains reveals APOE ε4‐dependent effects on glial translation pathways and neuronal synaptic function",
+   "authors": [
+    "Daniel C. Gingerich",
+    "Elliot Keats Shwab",
+    "Dellila Hodgson",
+    "Melanie E. Garrett",
+    "Gregory E. Crawford",
+    "Allison E. Ashley‐Koch",
+    "Ornit Chiba‐Falek"
+   ],
+   "journal": "Alzheimer's & Dementia",
+   "journal_id": "",
+   "date": "2026-11-24",
+   "abstract": "INTRODUCTION: Late-onset Alzheimer's disease (LOAD) is biologically heterogeneous, and apolipoprotein E (APOE) ε4-associated risk varies across ancestries. We investigated molecular mechanisms underlying LOAD and APOE ε4 effects in African ancestry (AA) individuals. METHODS: Multiomic single-cell transcriptomic and chromatin accessibility profiles were generated from AA brains and integrated to identify differentially expressed genes (DEGs), enriched pathways, transcription factor-cis-regulatory element-DEG (TF-cCRE-DEG) regulatory trios, and variant-disrupted regulatory networks. RESULTS: Glial subpopulations were enriched for APOE genotype-dependent DEGs, whereas neuronal subtypes exhibited predominantly APOE-independent LOAD-associated expression changes. APOE expression was upregulated in a microglial subtype of ε4 non-carriers (ε3/ε3). APOE ε4 carriers (ε3/ε4) showed impaired ribosomal and translational pathways, including L13a/GAIT, in specific glial populations. Integration of multiomic data identified numerous LOAD-associated TF-cCRE-DEG trios, particularly in glutamatergic neurons, including prostaglandin D synthase gene regulatory networks. Predicted regulatory-disrupting variants defined TF-cCRE-DEG-single-nucleotide variant quartets. DISCUSSION: These findings provide mechanistic insight into APOE-mediated LOAD risk and non-coding regulatory variation in AA populations, highlighting potential precision therapeutic targets.",
+   "type": "article",
+   "url": "https://doi.org/10.1002/alz.72020",
+   "scholar_id": "gregory-crawford",
+   "scholar_name": "Gregory Crawford",
+   "scholar_institution": "University of Zurich"
   },
   {
    "doi": "10.1093/restud/rdag122",
@@ -192,28 +214,6 @@
    "scholar_id": "fiona-scott-morton",
    "scholar_name": "Fiona Scott Morton",
    "scholar_institution": "Yale University"
-  },
-  {
-   "doi": "10.1002/alz.72020",
-   "title": "Integrative single‐cell multi‐omics of African ancestry Alzheimer's disease brains reveals APOE ε4‐dependent effects on glial translation pathways and neuronal synaptic function",
-   "authors": [
-    "Daniel C. Gingerich",
-    "Elliot Keats Shwab",
-    "Dellila Hodgson",
-    "Melanie E. Garrett",
-    "Gregory E. Crawford",
-    "Allison E. Ashley‐Koch",
-    "Ornit Chiba‐Falek"
-   ],
-   "journal": "Alzheimer's & Dementia",
-   "journal_id": "",
-   "date": "2026-11-01",
-   "abstract": "INTRODUCTION: Late-onset Alzheimer's disease (LOAD) is biologically heterogeneous, and apolipoprotein E (APOE) ε4-associated risk varies across ancestries. We investigated molecular mechanisms underlying LOAD and APOE ε4 effects in African ancestry (AA) individuals. METHODS: Multiomic single-cell transcriptomic and chromatin accessibility profiles were generated from AA brains and integrated to identify differentially expressed genes (DEGs), enriched pathways, transcription factor-cis-regulatory element-DEG (TF-cCRE-DEG) regulatory trios, and variant-disrupted regulatory networks. RESULTS: Glial subpopulations were enriched for APOE genotype-dependent DEGs, whereas neuronal subtypes exhibited predominantly APOE-independent LOAD-associated expression changes. APOE expression was upregulated in a microglial subtype of ε4 non-carriers (ε3/ε3). APOE ε4 carriers (ε3/ε4) showed impaired ribosomal and translational pathways, including L13a/GAIT, in specific glial populations. Integration of multiomic data identified numerous LOAD-associated TF-cCRE-DEG trios, particularly in glutamatergic neurons, including prostaglandin D synthase gene regulatory networks. Predicted regulatory-disrupting variants defined TF-cCRE-DEG-single-nucleotide variant quartets. DISCUSSION: These findings provide mechanistic insight into APOE-mediated LOAD risk and non-coding regulatory variation in AA populations, highlighting potential precision therapeutic targets.",
-   "type": "article",
-   "url": "https://doi.org/10.1002/alz.72020",
-   "scholar_id": "gregory-crawford",
-   "scholar_name": "Gregory Crawford",
-   "scholar_institution": "University of Zurich"
   },
   {
    "doi": "10.1038/s44284-026-00536-7",
@@ -1245,6 +1245,30 @@
    "scholar_institution": "George Washington University"
   },
   {
+   "doi": "10.1007/s10549-025-07880-7",
+   "title": "Correction: Effects of sorafenib on energy metabolism in breast cancer cells: role of AMPK–mTORC1 signaling",
+   "authors": [
+    "Claudia Fumarola",
+    "Cristina Caffarra",
+    "Silvia La Monica",
+    "Maricla Galetti",
+    "Roberta R Alfieri",
+    "Andrea Cavazzoni",
+    "Elena Galvani",
+    "Daniele Generali",
+    "等"
+   ],
+   "journal": "Breast Cancer Research and Treatment",
+   "journal_id": "",
+   "date": "2026-01-24",
+   "abstract": "",
+   "type": "erratum",
+   "url": "https://doi.org/10.1007/s10549-025-07880-7",
+   "scholar_id": "cristina-caffarra",
+   "scholar_name": "Cristina Caffarra",
+   "scholar_institution": "CEPR"
+  },
+  {
    "doi": "10.18632/oncotarget.28844",
    "title": "Correction: Enhancement of the anti-tumor activity of FGFR1 inhibition in squamous cell lung cancer by targeting downstream signaling involved in glucose metabolism",
    "authors": [
@@ -1404,30 +1428,6 @@
    "scholar_id": "jorge-padilla",
    "scholar_name": "Jorge Padilla",
    "scholar_institution": "Compass Lexecon"
-  },
-  {
-   "doi": "10.1007/s10549-025-07880-7",
-   "title": "Correction: Effects of sorafenib on energy metabolism in breast cancer cells: role of AMPK–mTORC1 signaling",
-   "authors": [
-    "Claudia Fumarola",
-    "Cristina Caffarra",
-    "Silvia La Monica",
-    "Maricla Galetti",
-    "Roberta R Alfieri",
-    "Andrea Cavazzoni",
-    "Elena Galvani",
-    "Daniele Generali",
-    "等"
-   ],
-   "journal": "Breast Cancer Research and Treatment",
-   "journal_id": "",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "erratum",
-   "url": "https://doi.org/10.1007/s10549-025-07880-7",
-   "scholar_id": "cristina-caffarra",
-   "scholar_name": "Cristina Caffarra",
-   "scholar_institution": "CEPR"
   },
   {
    "doi": "10.2139/ssrn.6985419",
