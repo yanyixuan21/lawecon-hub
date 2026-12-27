@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26 21:51",
- "doc_count": 332,
+ "updated_at": "2026-12-27 05:50",
+ "doc_count": 331,
  "heat": [
   {
    "term": "innovation",
@@ -43,15 +43,15 @@
    "count": 12
   },
   {
-   "term": "prices",
-   "count": 11
-  },
-  {
    "term": "strategic",
    "count": 11
   },
   {
    "term": "collusion",
+   "count": 10
+  },
+  {
+   "term": "prices",
    "count": 10
   },
   {
@@ -68,10 +68,6 @@
   },
   {
    "term": "role",
-   "count": 9
-  },
-  {
-   "term": "industry",
    "count": 9
   },
   {
@@ -144,6 +140,10 @@
   },
   {
    "term": "value",
+   "count": 7
+  },
+  {
+   "term": "industry",
    "count": 7
   },
   {
@@ -235,10 +235,6 @@
    "count": 6
   },
   {
-   "term": "input",
-   "count": 6
-  },
-  {
    "term": "time",
    "count": 6
   },
@@ -252,10 +248,6 @@
   },
   {
    "term": "interoperability",
-   "count": 6
-  },
-  {
-   "term": "downstream",
    "count": 6
   },
   {
@@ -280,6 +272,14 @@
   },
   {
    "term": "changes",
+   "count": 5
+  },
+  {
+   "term": "competitive",
+   "count": 5
+  },
+  {
+   "term": "third-party",
    "count": 5
   }
  ],
@@ -433,8 +433,8 @@
    ]
   },
   "rio": {
-   "count": 36,
-   "avg_authors": 2.2,
+   "count": 35,
+   "avg_authors": 2.3,
    "terms": [
     {
      "term": "horizontal mergers",
