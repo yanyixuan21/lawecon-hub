@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29 07:13",
- "count": 331,
+ "updated_at": "2026-12-29 20:00",
+ "count": 332,
  "articles": [
   {
    "doi": "10.1016/j.ijindorg.2026.103346",
@@ -87,6 +87,21 @@
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.irle.2026.106365"
+  },
+  {
+   "doi": "10.1080/17441056.2026.2782295",
+   "title": "Competition and welfare effects of European retail alliances: economic evidence",
+   "authors": [
+    "Delgadillo de Gyves E",
+    "Kleczka M",
+    "Lademann R"
+   ],
+   "journal": "European Competition Journal",
+   "journal_id": "ecj",
+   "date": "2026-12-29",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1080/17441056.2026.2782295"
   },
   {
    "doi": "10.1093/aler/ahag014",

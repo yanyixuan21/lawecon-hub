@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29 07:13",
- "doc_count": 331,
+ "updated_at": "2026-12-29 20:00",
+ "doc_count": 332,
  "heat": [
   {
    "term": "innovation",
@@ -91,6 +91,10 @@
    "count": 9
   },
   {
+   "term": "welfare",
+   "count": 8
+  },
+  {
    "term": "design",
    "count": 8
   },
@@ -132,10 +136,6 @@
   },
   {
    "term": "framework",
-   "count": 7
-  },
-  {
-   "term": "welfare",
    "count": 7
   },
   {
@@ -360,6 +360,52 @@
     }
    ]
   },
+  "ecj": {
+   "count": 22,
+   "avg_authors": 1.7,
+   "terms": [
+    {
+     "term": "merger control",
+     "count": 3
+    },
+    {
+     "term": "digital markets",
+     "count": 2
+    },
+    {
+     "term": "european commission",
+     "count": 2
+    },
+    {
+     "term": "merger",
+     "count": 6
+    },
+    {
+     "term": "competition",
+     "count": 5
+    },
+    {
+     "term": "markets",
+     "count": 5
+    },
+    {
+     "term": "european",
+     "count": 4
+    },
+    {
+     "term": "antitrust",
+     "count": 4
+    },
+    {
+     "term": "control",
+     "count": 3
+    },
+    {
+     "term": "digital",
+     "count": 3
+    }
+   ]
+  },
   "aler": {
    "count": 24,
    "avg_authors": 2.1,
@@ -382,52 +428,6 @@
     },
     {
      "term": "judicial",
-     "count": 3
-    }
-   ]
-  },
-  "ecj": {
-   "count": 21,
-   "avg_authors": 1.6,
-   "terms": [
-    {
-     "term": "merger control",
-     "count": 3
-    },
-    {
-     "term": "digital markets",
-     "count": 2
-    },
-    {
-     "term": "european commission",
-     "count": 2
-    },
-    {
-     "term": "merger",
-     "count": 6
-    },
-    {
-     "term": "markets",
-     "count": 5
-    },
-    {
-     "term": "antitrust",
-     "count": 4
-    },
-    {
-     "term": "competition",
-     "count": 4
-    },
-    {
-     "term": "control",
-     "count": 3
-    },
-    {
-     "term": "digital",
-     "count": 3
-    },
-    {
-     "term": "enforcement",
      "count": 3
     }
    ]
