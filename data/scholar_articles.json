@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30 06:32",
- "count": 158,
+ "updated_at": "2026-12-30 23:30",
+ "count": 159,
  "articles": [
   {
    "doi": "10.1002/alz.71902",
@@ -2490,6 +2490,24 @@
    "scholar_id": "ariel-ezrachi",
    "scholar_name": "Ariel Ezrachi",
    "scholar_institution": "University of Oxford"
+  },
+  {
+   "doi": "",
+   "title": "Europe's payments bottleneck: Merchant choice as a competition remedy",
+   "authors": [
+    "Roman Inderst",
+    "Tommaso Valletti",
+    "Christoph Wentzien"
+   ],
+   "journal": "RePEc: Research Papers in Economics",
+   "journal_id": "",
+   "date": "2026-01-01",
+   "abstract": "A decade after the EU Interchange Fee Regulation, the central competition problem in European card payments has not disappeared. Fee caps regulate one important price component, but they do not by themselves create a credible merchant-side outside option at the point of sale. Merchants remain exposed to payment methods that are, in practice, difficult to refuse and difficult to steer away from. This Policy Letter argues that the next step in European payments policy should therefore be structural rather than merely pricebased. Building on the German experience with electronic direct debit and its migration into the SEPA direct debit framework, we propose a European right for merchants to initiate direct debit transactions from debit-card credentials. Such a right would discipline card-scheme fees, reduce dependence on non-European payment infrastructures, and strengthen contestability in European retail payments.",
+   "type": "preprint",
+   "url": "https://openalex.org/works/W7255164284",
+   "scholar_id": "tommaso-valletti",
+   "scholar_name": "Tommaso Valletti",
+   "scholar_institution": "Imperial College London"
   },
   {
    "doi": "10.1093/joclec/nhaf035",

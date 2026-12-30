@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30 06:32",
+ "updated_at": "2026-12-30 23:30",
  "doc_count": 331,
  "heat": [
   {
@@ -91,15 +91,15 @@
    "count": 9
   },
   {
+   "term": "dynamic",
+   "count": 8
+  },
+  {
    "term": "welfare",
    "count": 8
   },
   {
    "term": "design",
-   "count": 8
-  },
-  {
-   "term": "dynamic",
    "count": 8
   },
   {
