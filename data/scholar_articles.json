@@ -1,7 +1,48 @@
 {
- "updated_at": "2026-12-31 06:26",
- "count": 159,
+ "updated_at": "2026-12-31 19:53",
+ "count": 160,
  "articles": [
+  {
+   "doi": "10.1038/s41467-026-79602-6",
+   "title": "Enhancer-driven gene regulatory network of human forebrain development provides insights into autism",
+   "authors": [
+    "Alexandre Jourdon",
+    "Jessica Mariani",
+    "Abhiram Natu",
+    "Feinan Wu",
+    "Boxun Li",
+    "Davide Capauto",
+    "Kevin T. Hagy",
+    "Scott Norton",
+    "等"
+   ],
+   "journal": "Nature Communications",
+   "journal_id": "",
+   "date": "2026-12-30",
+   "abstract": "Cell differentiation is orchestrated by transcription factors binding to enhancers, shaping gene regulatory networks that drive neuronal lineage specification. Deciphering these enhancer-driven networks in human forebrain development is essential for understanding the genetic basis of neurodevelopmental disorders. Through integrative epigenomic and transcriptomic analyses of human forebrain organoids derived from 10 male individuals with autism spectrum disorder and their neurotypical fathers, we construct a comprehensive enhancer-driven gene regulatory network of early neurodevelopment. This network reveals hierarchical regulatory layers upstream of neuronal cell fate genes, experimentally validated via CRISPR interference and loss-of-function analyses. A subnetwork links autism-associated transcriptomic alterations to opposite activities of the transcription factors FOXG1, BHLHE22, EOMES, and NEUROD2, driving increased or decreased excitatory neuron specification in (respectively) macrocephalic or normocephalic individuals with autism. These findings support the association of autism with disruption of enhancer-driven regulatory networks altering neuronal cell fate decisions in the developing fetal brain.",
+   "type": "article",
+   "url": "https://doi.org/10.1038/s41467-026-79602-6",
+   "scholar_id": "gregory-crawford",
+   "scholar_name": "Gregory Crawford",
+   "scholar_institution": "University of Zurich"
+  },
+  {
+   "doi": "10.1093/jleo/ewag038",
+   "title": "Mergers, lobbying, and elections: is there a “curse of bigness”?",
+   "authors": [
+    "Matteo Broso",
+    "Tommaso Valletti"
+   ],
+   "journal": "The Journal of Law Economics and Organization",
+   "journal_id": "",
+   "date": "2026-12-29",
+   "abstract": "We study the impact of mergers on quid-pro-quo lobbying and elections in a political agency model. Two incumbent firms can lobby an incumbent politician to block a pro-competitive reform. The politician’s type determines whether they are susceptible to the firms’ influence or not. A representative voter tries to infer the politician’s type by monitoring the policy-making process. We show that lobbying increases when firms merge because rents from political protection are not dissipated by price competition. While greater market concentration may increase prices and political influence, it also improves voters’ ability to screen bad politicians by observing distorted policy outcomes. This generates a novel trade-off: mergers can harm consumers through market and political power, yet improve selection of politicians. We characterize when standard consumer welfare–based merger control is too lenient or too strict once these political economy effects are taken into account.",
+   "type": "article",
+   "url": "https://doi.org/10.1093/jleo/ewag038",
+   "scholar_id": "tommaso-valletti",
+   "scholar_name": "Tommaso Valletti",
+   "scholar_institution": "Imperial College London"
+  },
   {
    "doi": "10.1002/alz.71902",
    "title": "TOX‐AD preclinical program: Exposome effects of environmental neurotoxicants on brain aging and Alzheimer's disease",
@@ -172,30 +213,6 @@
    "scholar_id": "jean-tirole",
    "scholar_name": "Jean Tirole",
    "scholar_institution": "Toulouse School of Economics"
-  },
-  {
-   "doi": "10.1038/s41467-026-79602-6",
-   "title": "Enhancer-driven gene regulatory network of human forebrain development provides insights into autism",
-   "authors": [
-    "Alexandre Jourdon",
-    "Jessica Mariani",
-    "Abhiram Natu",
-    "Feinan Wu",
-    "Boxun Li",
-    "Davide Capauto",
-    "Kevin T. Hagy",
-    "Scott Norton",
-    "等"
-   ],
-   "journal": "Nature Communications",
-   "journal_id": "",
-   "date": "2026-11-14",
-   "abstract": "Cell differentiation is orchestrated by transcription factors binding to enhancers, shaping gene regulatory networks that drive neuronal lineage specification. Deciphering these enhancer-driven networks in human forebrain development is essential for understanding the genetic basis of neurodevelopmental disorders. Through integrative epigenomic and transcriptomic analyses of human forebrain organoids derived from 10 male individuals with autism spectrum disorder and their neurotypical fathers, we construct a comprehensive enhancer-driven gene regulatory network of early neurodevelopment. This network reveals hierarchical regulatory layers upstream of neuronal cell fate genes, experimentally validated via CRISPR interference and loss-of-function analyses. A subnetwork links autism-associated transcriptomic alterations to opposite activities of the transcription factors FOXG1, BHLHE22, EOMES, and NEUROD2, driving increased or decreased excitatory neuron specification in (respectively) macrocephalic or normocephalic individuals with autism. These findings support the association of autism with disruption of enhancer-driven regulatory networks altering neuronal cell fate decisions in the developing fetal brain.",
-   "type": "article",
-   "url": "https://doi.org/10.1038/s41467-026-79602-6",
-   "scholar_id": "gregory-crawford",
-   "scholar_name": "Gregory Crawford",
-   "scholar_institution": "University of Zurich"
   },
   {
    "doi": "10.64898/2026.11.05.26367384",

@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31 06:25",
- "count": 331,
+ "updated_at": "2026-12-31 19:52",
+ "count": 332,
  "articles": [
   {
    "doi": "10.1016/j.ijindorg.2026.103346",
@@ -100,6 +100,20 @@
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103360"
+  },
+  {
+   "doi": "10.1016/j.irle.2026.106372",
+   "title": "Jury size and the Blackstonian tradeoff",
+   "authors": [
+    "Luppi B",
+    "Parisi F"
+   ],
+   "journal": "International Review of Law and Economics",
+   "journal_id": "irle",
+   "date": "2026-12-31",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.irle.2026.106372"
   },
   {
    "doi": "10.1080/17441056.2026.2782295",
@@ -583,18 +597,18 @@
    "url": "https://doi.org/10.1007/s10657-026-09892-0"
   },
   {
-   "doi": "10.1016/j.irle.2026.106372",
-   "title": "Jury size and the Blackstonian tradeoff",
+   "doi": "10.1016/j.ijindorg.2026.103361",
+   "title": "Learning Match Quality",
    "authors": [
-    "Luppi B",
-    "Parisi F"
+    "Fishman A",
+    "Lubensky D"
    ],
-   "journal": "International Review of Law and Economics",
-   "journal_id": "irle",
+   "journal": "International Journal of Industrial Organization",
+   "journal_id": "ijio",
    "date": "2026-12-01",
    "abstract": "",
    "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.irle.2026.106372"
+   "url": "https://doi.org/10.1016/j.ijindorg.2026.103361"
   },
   {
    "doi": "10.1007/s11151-026-10074-0",

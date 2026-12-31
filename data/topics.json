@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31 06:26",
- "doc_count": 331,
+ "updated_at": "2026-12-31 19:53",
+ "doc_count": 332,
  "heat": [
   {
    "term": "innovation",
@@ -59,6 +59,10 @@
    "count": 10
   },
   {
+   "term": "quality",
+   "count": 10
+  },
+  {
    "term": "private",
    "count": 10
   },
@@ -68,10 +72,6 @@
   },
   {
    "term": "role",
-   "count": 9
-  },
-  {
-   "term": "quality",
    "count": 9
   },
   {
@@ -135,6 +135,10 @@
    "count": 7
   },
   {
+   "term": "size",
+   "count": 7
+  },
+  {
    "term": "framework",
    "count": 7
   },
@@ -148,10 +152,6 @@
   },
   {
    "term": "power",
-   "count": 7
-  },
-  {
-   "term": "size",
    "count": 7
   },
   {
@@ -285,7 +285,7 @@
  ],
  "profiles": {
   "ijio": {
-   "count": 95,
+   "count": 96,
    "avg_authors": 2.5,
    "terms": [
     {
