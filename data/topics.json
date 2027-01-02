@@ -1,22 +1,26 @@
 {
- "updated_at": "2027-01-01 19:54",
- "doc_count": 332,
+ "updated_at": "2027-01-02 06:22",
+ "doc_count": 299,
  "heat": [
   {
+   "term": "competition",
+   "count": 33
+  },
+  {
    "term": "innovation",
-   "count": 21
-  },
-  {
-   "term": "optimal",
-   "count": 18
-  },
-  {
-   "term": "firms",
-   "count": 18
+   "count": 19
   },
   {
    "term": "tax",
    "count": 17
+  },
+  {
+   "term": "optimal",
+   "count": 17
+  },
+  {
+   "term": "firms",
+   "count": 16
   },
   {
    "term": "consumer",
@@ -32,18 +36,14 @@
   },
   {
    "term": "entry",
-   "count": 15
+   "count": 14
   },
   {
    "term": "firm",
-   "count": 12
+   "count": 11
   },
   {
    "term": "cost",
-   "count": 12
-  },
-  {
-   "term": "strategic",
    "count": 11
   },
   {
@@ -59,11 +59,11 @@
    "count": 10
   },
   {
-   "term": "quality",
+   "term": "strategic",
    "count": 10
   },
   {
-   "term": "private",
+   "term": "quality",
    "count": 10
   },
   {
@@ -79,11 +79,11 @@
    "count": 9
   },
   {
-   "term": "judicial",
+   "term": "private",
    "count": 9
   },
   {
-   "term": "incentives",
+   "term": "judicial",
    "count": 9
   },
   {
@@ -99,10 +99,6 @@
    "count": 8
   },
   {
-   "term": "design",
-   "count": 8
-  },
-  {
    "term": "justice",
    "count": 8
   },
@@ -115,23 +111,11 @@
    "count": 8
   },
   {
-   "term": "disclosure",
-   "count": 8
-  },
-  {
    "term": "remedies",
    "count": 8
   },
   {
-   "term": "industrial",
-   "count": 8
-  },
-  {
    "term": "digital markets",
-   "count": 7
-  },
-  {
-   "term": "public procurement",
    "count": 7
   },
   {
@@ -143,11 +127,11 @@
    "count": 7
   },
   {
-   "term": "value",
+   "term": "design",
    "count": 7
   },
   {
-   "term": "industry",
+   "term": "value",
    "count": 7
   },
   {
@@ -159,15 +143,19 @@
    "count": 7
   },
   {
+   "term": "incentives",
+   "count": 7
+  },
+  {
    "term": "efficiency",
    "count": 7
   },
   {
-   "term": "auctions",
+   "term": "public procurement",
    "count": 6
   },
   {
-   "term": "choice",
+   "term": "auctions",
    "count": 6
   },
   {
@@ -184,10 +172,6 @@
   },
   {
    "term": "settlement",
-   "count": 6
-  },
-  {
-   "term": "china",
    "count": 6
   },
   {
@@ -243,11 +227,11 @@
    "count": 6
   },
   {
-   "term": "state",
+   "term": "interoperability",
    "count": 6
   },
   {
-   "term": "interoperability",
+   "term": "disclosure",
    "count": 6
   },
   {
@@ -263,11 +247,11 @@
    "count": 6
   },
   {
-   "term": "trade",
+   "term": "costly",
    "count": 5
   },
   {
-   "term": "costly",
+   "term": "choice",
    "count": 5
   },
   {
@@ -281,55 +265,25 @@
   {
    "term": "third-party",
    "count": 5
+  },
+  {
+   "term": "institutions",
+   "count": 5
+  },
+  {
+   "term": "endogenous",
+   "count": 5
+  },
+  {
+   "term": "selection",
+   "count": 5
+  },
+  {
+   "term": "industry",
+   "count": 5
   }
  ],
  "profiles": {
-  "ijio": {
-   "count": 96,
-   "avg_authors": 2.5,
-   "terms": [
-    {
-     "term": "state-owned enterprises",
-     "count": 2
-    },
-    {
-     "term": "price competition",
-     "count": 2
-    },
-    {
-     "term": "machine learning",
-     "count": 2
-    },
-    {
-     "term": "market power",
-     "count": 2
-    },
-    {
-     "term": "mergers investments",
-     "count": 2
-    },
-    {
-     "term": "manufacturing firms",
-     "count": 2
-    },
-    {
-     "term": "market definition",
-     "count": 2
-    },
-    {
-     "term": "competition market",
-     "count": 2
-    },
-    {
-     "term": "market",
-     "count": 16
-    },
-    {
-     "term": "price",
-     "count": 9
-    }
-   ]
-  },
   "irle": {
    "count": 37,
    "avg_authors": 2.3,
@@ -357,6 +311,52 @@
     {
      "term": "firms",
      "count": 3
+    }
+   ]
+  },
+  "ijio": {
+   "count": 71,
+   "avg_authors": 2.5,
+   "terms": [
+    {
+     "term": "market power",
+     "count": 2
+    },
+    {
+     "term": "mergers investments",
+     "count": 2
+    },
+    {
+     "term": "market",
+     "count": 11
+    },
+    {
+     "term": "price",
+     "count": 7
+    },
+    {
+     "term": "competition",
+     "count": 6
+    },
+    {
+     "term": "mergers",
+     "count": 5
+    },
+    {
+     "term": "costs",
+     "count": 5
+    },
+    {
+     "term": "power",
+     "count": 5
+    },
+    {
+     "term": "data",
+     "count": 5
+    },
+    {
+     "term": "innovation",
+     "count": 4
     }
    ]
   },
@@ -547,8 +547,8 @@
    "terms": []
   },
   "jls": {
-   "count": 18,
-   "avg_authors": 2.2,
+   "count": 10,
+   "avg_authors": 2.8,
    "terms": []
   },
   "hlr": {

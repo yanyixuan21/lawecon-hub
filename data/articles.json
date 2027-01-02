@@ -1,7 +1,61 @@
 {
- "updated_at": "2027-01-01 19:53",
- "count": 332,
+ "updated_at": "2027-01-02 06:21",
+ "count": 299,
  "articles": [
+  {
+   "doi": "10.1016/j.irle.2026.106364",
+   "title": "The political economy of beliefs: Why fiscal and social conservatives come hand-in-hand",
+   "authors": [
+    "Chen D L",
+    "Lind J T"
+   ],
+   "journal": "International Review of Law and Economics",
+   "journal_id": "irle",
+   "date": "2027-01-02",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.irle.2026.106364"
+  },
+  {
+   "doi": "10.1016/j.irle.2026.106365",
+   "title": "Costly resistance, insulation, and procedure choice",
+   "authors": [
+    "Radulović B"
+   ],
+   "journal": "International Review of Law and Economics",
+   "journal_id": "irle",
+   "date": "2027-01-02",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.irle.2026.106365"
+  },
+  {
+   "doi": "10.1016/j.ijindorg.2026.103360",
+   "title": "Fast and simple inner-loop algorithms of static/dynamic BLP estimations",
+   "authors": [
+    "Fukasawa T"
+   ],
+   "journal": "International Journal of Industrial Organization",
+   "journal_id": "ijio",
+   "date": "2027-01-02",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.ijindorg.2026.103360"
+  },
+  {
+   "doi": "10.1016/j.irle.2026.106372",
+   "title": "Jury size and the Blackstonian tradeoff",
+   "authors": [
+    "Luppi B",
+    "Parisi F"
+   ],
+   "journal": "International Review of Law and Economics",
+   "journal_id": "irle",
+   "date": "2027-01-02",
+   "abstract": "",
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.irle.2026.106372"
+  },
   {
    "doi": "10.1016/j.ijindorg.2026.103346",
    "title": "Collusion detection with graph neural networks",
@@ -60,60 +114,6 @@
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1016/j.ijindorg.2026.103359"
-  },
-  {
-   "doi": "10.1016/j.irle.2026.106364",
-   "title": "The political economy of beliefs: Why fiscal and social conservatives come hand-in-hand",
-   "authors": [
-    "Chen D L",
-    "Lind J T"
-   ],
-   "journal": "International Review of Law and Economics",
-   "journal_id": "irle",
-   "date": "2027-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.irle.2026.106364"
-  },
-  {
-   "doi": "10.1016/j.irle.2026.106365",
-   "title": "Costly resistance, insulation, and procedure choice",
-   "authors": [
-    "Radulović B"
-   ],
-   "journal": "International Review of Law and Economics",
-   "journal_id": "irle",
-   "date": "2027-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.irle.2026.106365"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2026.103360",
-   "title": "Fast and simple inner-loop algorithms of static/dynamic BLP estimations",
-   "authors": [
-    "Fukasawa T"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2027-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2026.103360"
-  },
-  {
-   "doi": "10.1016/j.irle.2026.106372",
-   "title": "Jury size and the Blackstonian tradeoff",
-   "authors": [
-    "Luppi B",
-    "Parisi F"
-   ],
-   "journal": "International Review of Law and Economics",
-   "journal_id": "irle",
-   "date": "2027-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.irle.2026.106372"
   },
   {
    "doi": "10.1080/17441056.2026.2782295",
@@ -4201,472 +4201,6 @@
    "abstract": "",
    "type": "journal-article",
    "url": "https://doi.org/10.1080/17441056.2026.2641378"
-  },
-  {
-   "doi": "10.1086/737229",
-   "title": "Forms of Commitment: Comparing Written and Verbal Consent in Three                     Psychological Experiments",
-   "authors": [
-    "Sommers R",
-    "Bohns V K"
-   ],
-   "journal": "The Journal of Legal Studies",
-   "journal_id": "jls",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1086/737229"
-  },
-  {
-   "doi": "10.1086/734720",
-   "title": "Behavior-Based Price Discrimination and Data Protection in the Age of                     Algorithms",
-   "authors": [
-    "Porat H"
-   ],
-   "journal": "The Journal of Legal Studies",
-   "journal_id": "jls",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1086/734720"
-  },
-  {
-   "doi": "10.1086/736135",
-   "title": "Standardization and Innovation in Venture Capital Contracting:                     Evidence from Startup Company Charters",
-   "authors": [
-    "Bartlett R"
-   ],
-   "journal": "The Journal of Legal Studies",
-   "journal_id": "jls",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1086/736135"
-  },
-  {
-   "doi": "10.1086/734867",
-   "title": "Live Broadcasting the Courtroom: A Field Experiment Using Real                     Trials",
-   "authors": [
-    "Liu J Z",
-    "Tang Y"
-   ],
-   "journal": "The Journal of Legal Studies",
-   "journal_id": "jls",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1086/734867"
-  },
-  {
-   "doi": "10.1086/735205",
-   "title": "Reducing Sympathy Bias: The Impact of Statutory Interpretation                     Methods",
-   "authors": [
-    "Katz O"
-   ],
-   "journal": "The Journal of Legal Studies",
-   "journal_id": "jls",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1086/735205"
-  },
-  {
-   "doi": "10.1086/733918",
-   "title": "Punishment Menus",
-   "authors": [
-    "Alfago M G",
-    "Klick J",
-    "Mungan M C"
-   ],
-   "journal": "The Journal of Legal Studies",
-   "journal_id": "jls",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1086/733918"
-  },
-  {
-   "doi": "10.1086/734034",
-   "title": "On the Law of the Household: The Principles Used by Parents in                     Disciplining Their Children",
-   "authors": [
-    "Shavell S"
-   ],
-   "journal": "The Journal of Legal Studies",
-   "journal_id": "jls",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1086/734034"
-  },
-  {
-   "doi": "10.1086/740651",
-   "title": "Front Matter",
-   "authors": [],
-   "journal": "The Journal of Legal Studies",
-   "journal_id": "jls",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1086/740651"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103210",
-   "title": "Information disclosure in expert's market with diagnostic uncertainty",
-   "authors": [
-    "Zhao L"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103210"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103243",
-   "title": "Lessons on industrial policy from industrial organization: Introduction to the special issue",
-   "authors": [
-    "Van Biesebroeck J",
-    "Zhang H"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103243"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103242",
-   "title": "The effects of LCC subsidies on the tourism industry",
-   "authors": [
-    "Bontemps C",
-    "Martini G",
-    "Porta F"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103242"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103240",
-   "title": "State aid for broadband and crowding out of private investment: Evidence from the French market",
-   "authors": [
-    "Bourreau M",
-    "Grzybowski L",
-    "Muñoz-Acevedo Á"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103240"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103228",
-   "title": "Public procurement cartels: A large-sample testing of screens using machine learning",
-   "authors": [
-    "Fazekas M",
-    "Tóth B",
-    "Wachs J",
-    "Abdou A"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103228"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103220",
-   "title": "Growing bigger or becoming stronger: A response of downstream manufacturing firms to the coal price shock",
-   "authors": [
-    "Hou Y",
-    "Wan P",
-    "Yang M"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103220"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103218",
-   "title": "Generic entry, price competition, and market segmentation in the prescription drug market – a comment",
-   "authors": [
-    "Jelovac I"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103218"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103219",
-   "title": "Information disclosure and information acquisition in credit markets",
-   "authors": [
-    "Eccles P",
-    "Siciliani P"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103219"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103237",
-   "title": "Industrial policy and capacity utilization: Evidence from China’s five-year plans",
-   "authors": [
-    "Li H",
-    "Lu W",
-    "Xie X",
-    "Yin H"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103237"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103233",
-   "title": "Is the pursuit of a competition-friendly industrial policy desirable? Evidence from Korea's post-Asian Financial Crisis policy shift",
-   "authors": [
-    "Kwon N",
-    "Park M",
-    "Sung W"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103233"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103235",
-   "title": "Standard-setting and the incentives to innovate: Evidence from the IEEE patent policy update",
-   "authors": [
-    "Bonani M"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103235"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103236",
-   "title": "Comparative advantage and optimal trade policy with strategic interactions",
-   "authors": [
-    "Dai M",
-    "Hsu W",
-    "Jin W",
-    "Wang Y",
-    "Yang S"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103236"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103239",
-   "title": "Supply chain disruption and precautionary industrial policy",
-   "authors": [
-    "Motta M",
-    "Polo M"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103239"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103227",
-   "title": "Patents and the choice of research projects",
-   "authors": [
-    "Teshima N"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103227"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103232",
-   "title": "Technology spillovers from Sino-foreign auto joint ventures to indigenous brands",
-   "authors": [
-    "Liang J",
-    "Qiu L D",
-    "Xiao J"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103232"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103238",
-   "title": "Subsidies, new firms, and productivity in global manufacturing",
-   "authors": [
-    "Belloc F",
-    "Lofaro A"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103238"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2026.103266",
-   "title": "What is the “right” geographic market definition?",
-   "authors": [
-    "Genakos C",
-    "Kampouris T"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2026.103266"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103229",
-   "title": "Industrial policy in China: Its development and ongoing transformation",
-   "authors": [
-    "Fu X",
-    "Lin P",
-    "Ye G"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103229"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103244",
-   "title": "Incentives for contract designers and contractual design",
-   "authors": [
-    "Rodivilov A"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103244"
-  },
-  {
-   "doi": "10.1016/s0167-7187(26)00006-8",
-   "title": "Editorial Board",
-   "authors": [],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/s0167-7187(26)00006-8"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103230",
-   "title": "Industrial policies and innovation: Evidence from the global automobile industry",
-   "authors": [
-    "Barwick P J",
-    "Kwon H",
-    "Li S",
-    "Wang Y",
-    "Zahur N B"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103230"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103241",
-   "title": "Can a tiger change its stripes? Reform of Chinese state-owned enterprises in the penumbra of the state",
-   "authors": [
-    "Harrison A",
-    "Wang P",
-    "Zhao M",
-    "Meyer M",
-    "Zhao L"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103241"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103234",
-   "title": "The effectiveness of ’in-market’ and ’out-of-market’ liberalization policies. Evidence from Indian produce markets",
-   "authors": [
-    "Itin-Shwartz B"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103234"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103245",
-   "title": "Outsourcing without cost advantages",
-   "authors": [
-    "Milliou C"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103245"
-  },
-  {
-   "doi": "10.1016/j.ijindorg.2025.103231",
-   "title": "China-US trade war: Firm import-export linkage along global supply chains",
-   "authors": [
-    "Tian W",
-    "Yu M",
-    "Zheng C"
-   ],
-   "journal": "International Journal of Industrial Organization",
-   "journal_id": "ijio",
-   "date": "2026-01-01",
-   "abstract": "",
-   "type": "journal-article",
-   "url": "https://doi.org/10.1016/j.ijindorg.2025.103231"
   }
  ]
 }
